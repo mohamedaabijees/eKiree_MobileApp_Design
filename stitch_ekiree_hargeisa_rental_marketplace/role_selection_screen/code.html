@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#002d45",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "secondary-fixed-dim": "#fbbc00",
+                    "tertiary": "#8dcdff",
+                    "surface-bright": "#393939",
+                    "inverse-primary": "#9a4600",
+                    "surface-variant": "#353534",
+                    "error-container": "#93000a",
+                    "surface-container-low": "#1c1b1b",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#df7328",
+                    "on-secondary-container": "#6d5000",
+                    "on-tertiary": "#00344f",
+                    "surface": "#131313",
+                    "outline-variant": "#564338",
+                    "surface-container-high": "#2a2a2a",
+                    "inverse-on-surface": "#313030",
+                    "error": "#ffb4ab",
+                    "primary": "#ffb68d",
+                    "on-primary-container": "#481d00",
+                    "tertiary-container": "#2299da",
+                    "surface-tint": "#ffb68d",
+                    "on-secondary": "#402d00",
+                    "primary-fixed-dim": "#ffb68d",
+                    "secondary": "#ffe2ab",
+                    "on-surface-variant": "#ddc1b3",
+                    "secondary-fixed": "#ffdfa0",
+                    "outline": "#a58c7f",
+                    "on-surface": "#e5e2e1",
+                    "background": "#131313",
+                    "surface-container-highest": "#353534",
+                    "primary-fixed": "#ffdbc9",
+                    "on-secondary-fixed": "#261a00",
+                    "on-tertiary-fixed": "#001e30",
+                    "tertiary-fixed-dim": "#8dcdff",
+                    "on-error": "#690005",
+                    "on-tertiary-fixed-variant": "#004b70",
+                    "secondary-container": "#ffbf00",
+                    "on-primary-fixed-variant": "#763400",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-dim": "#131313",
+                    "surface-container": "#201f1f",
+                    "on-primary": "#532200",
+                    "on-primary-fixed": "#321200",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#cae6ff",
+                    "on-background": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "gutter": "16px",
+                    "container-margin": "20px",
+                    "stack-lg": "48px",
+                    "stack-md": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "button-text": ["Plus Jakarta Sans"],
+                    "body-md": ["\"Source Serif 4\""],
+                    "label-caps": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["\"Source Serif 4\""]
+            },
+            "fontSize": {
+                    "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            transition: all 0.3s ease;
+        }
+        .role-card:active {
+            transform: scale(0.98);
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background: rgba(30, 30, 30, 0.6);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col overflow-x-hidden">
+<!-- Top Navigation Placeholder (Suppressed per Shell Logic for Transactional Flow) -->
+<header class="flex justify-between items-center px-container-margin py-stack-md w-full sticky top-0 z-50">
+<div class="font-display-lg-mobile text-display-lg-mobile text-primary font-bold">eKiree</div>
+<button class="p-base rounded-full hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-on-surface">close</span>
+</button>
+</header>
+<main class="flex-1 flex flex-col px-container-margin py-stack-lg relative">
+<!-- Atmospheric Background Element -->
+<div class="absolute top-1/4 -right-20 w-64 h-64 bg-primary/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="absolute bottom-1/4 -left-20 w-80 h-80 bg-secondary/5 rounded-full blur-[120px] pointer-events-none"></div>
+<!-- Hero Content -->
+<div class="max-w-2xl mx-auto text-center mb-stack-lg">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg mb-base text-on-surface">Ku soo dhawaaw eKiree</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Dooro habka aad u rabto inaad u isticmaasho adeegga maanta.</p>
+</div>
+<!-- Role Selection Cards -->
+<div class="flex-1 grid grid-cols-1 md:grid-cols-2 gap-gutter max-w-5xl mx-auto w-full items-stretch">
+<!-- Renter Option -->
+<button class="role-card group relative flex flex-col items-center justify-center p-stack-lg rounded-xl border border-outline-variant bg-surface-container hover:border-primary transition-all duration-300 shadow-lg text-center overflow-hidden">
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="mb-stack-md w-24 h-24 flex items-center justify-center rounded-full bg-surface-container-high border border-outline-variant group-hover:border-primary group-hover:bg-primary-container transition-all">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary-container !text-[48px]">search</span>
+</div>
+<h2 class="font-headline-md text-headline-md mb-base text-on-surface">Waxaan rabaa inaan guri kireysto</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[280px]">Raadi guriga riyadaada ee ku yaal Hargeisa iyo nawaaxigeeda.</p>
+<div class="mt-stack-md flex items-center text-primary font-button-text text-button-text opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+                    Bilow raadinta <span class="material-symbols-outlined ml-base">arrow_forward</span>
+</div>
+</button>
+<!-- Owner Option -->
+<button class="role-card group relative flex flex-col items-center justify-center p-stack-lg rounded-xl border border-outline-variant bg-surface-container hover:border-secondary transition-all duration-300 shadow-lg text-center overflow-hidden">
+<div class="absolute inset-0 bg-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="mb-stack-md w-24 h-24 flex items-center justify-center rounded-full bg-surface-container-high border border-outline-variant group-hover:border-secondary group-hover:bg-secondary-container transition-all">
+<span class="material-symbols-outlined text-secondary group-hover:text-on-secondary-container !text-[48px]">add_home</span>
+</div>
+<h2 class="font-headline-md text-headline-md mb-base text-on-surface">Waxaan rabaa inaan guri kireeyo</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[280px]">Ku soo bandhig hantidaada suuqayada si aad u hesho kireystayaal lagu kalsoon yahay.</p>
+<div class="mt-stack-md flex items-center text-secondary font-button-text text-button-text opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+                    Xayeysii gurigaaga <span class="material-symbols-outlined ml-base">arrow_forward</span>
+</div>
+</button>
+</div>
+<!-- Secondary Action -->
+<div class="mt-stack-lg text-center">
+<p class="font-body-md text-body-md text-on-surface-variant mb-base">Horey ma u leedahay xisaab?</p>
+<button class="px-stack-md py-base font-button-text text-button-text text-primary hover:bg-primary/10 rounded-lg transition-colors">
+                Soo gal halkan
+            </button>
+</div>
+</main>
+<!-- Visual Footer Accent -->
+<footer class="mt-auto py-stack-md flex justify-center opacity-40">
+<div class="flex gap-base">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="w-8 h-1.5 rounded-full bg-primary/40"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+</div>
+</footer>
+<!-- No BottomNavBar for Transactional Role Selection -->
+<script>
+        // Micro-interactions for role selection
+        const cards = document.querySelectorAll('.role-card');
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                // Visual feedback
+                card.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    card.style.transform = '';
+                    // Placeholder for navigation logic
+                    console.log('Role selected: ' + card.querySelector('h2').innerText);
+                }, 150);
+            });
+        });
+
+        // Simple parallax effect on scroll for atmospheric circles
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const bgCircles = document.querySelectorAll('.blur-full');
+            bgCircles.forEach((circle, index) => {
+                const speed = (index + 1) * 0.1;
+                circle.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree - Dejinta</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom scrollbar for charcoal theme */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353534;
+            border-radius: 10px;
+        }
+        
+        .glass-panel {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .accent-glow {
+            box-shadow: 0 0 20px rgba(210, 105, 30, 0.15);
+        }
+
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        input[type="range"]::-webkit-slider-runnable-track {
+            background: #353534;
+            height: 6px;
+            border-radius: 3px;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            margin-top: -5px;
+            background-color: #ffb68d;
+            height: 16px;
+            width: 16px;
+            border-radius: 50%;
+        }
+
+        /* Toggle Switch Styling */
+        .toggle-dot {
+            transition: all 0.3s ease-in-out;
+        }
+        input:checked ~ .toggle-bg {
+            background-color: #df7328;
+        }
+        input:checked ~ .toggle-dot {
+            transform: translateX(100%);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#cae6ff",
+                    "surface-variant": "#353534",
+                    "outline-variant": "#564338",
+                    "on-primary": "#532200",
+                    "on-background": "#e5e2e1",
+                    "surface-container-high": "#2a2a2a",
+                    "on-secondary": "#402d00",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-surface": "#e5e2e1",
+                    "on-secondary-container": "#6d5000",
+                    "inverse-on-surface": "#313030",
+                    "surface-container-low": "#1c1b1b",
+                    "inverse-surface": "#e5e2e1",
+                    "on-tertiary": "#00344f",
+                    "inverse-primary": "#9a4600",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#353534",
+                    "secondary-fixed-dim": "#fbbc00",
+                    "outline": "#a58c7f",
+                    "secondary": "#ffe2ab",
+                    "primary-fixed-dim": "#ffb68d",
+                    "on-tertiary-fixed": "#001e30",
+                    "surface-dim": "#131313",
+                    "secondary-fixed": "#ffdfa0",
+                    "tertiary": "#8dcdff",
+                    "background": "#131313",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "on-surface-variant": "#ddc1b3",
+                    "on-primary-container": "#481d00",
+                    "surface-tint": "#ffb68d",
+                    "primary-fixed": "#ffdbc9",
+                    "tertiary-container": "#2299da",
+                    "surface-container": "#201f1f",
+                    "on-primary-fixed-variant": "#763400",
+                    "tertiary-fixed-dim": "#8dcdff",
+                    "surface-bright": "#393939",
+                    "on-secondary-fixed": "#261a00",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "surface": "#131313",
+                    "secondary-container": "#ffbf00",
+                    "primary-container": "#df7328",
+                    "on-tertiary-container": "#002d45",
+                    "error-container": "#93000a",
+                    "primary": "#ffb68d",
+                    "on-tertiary-fixed-variant": "#004b70",
+                    "on-primary-fixed": "#321200"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-margin": "20px",
+                    "base": "8px",
+                    "stack-sm": "12px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "button-text": ["Plus Jakarta Sans"],
+                    "body-lg": ["\"Source Serif 4\""],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["\"Source Serif 4\""],
+                    "label-caps": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md overflow-x-hidden pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background shadow-sm border-b border-surface-variant flex justify-between items-center px-container-margin h-16">
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">eKiree</h1>
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="mt-24 px-container-margin max-w-2xl mx-auto space-y-stack-md">
+<!-- Header Section -->
+<section class="mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Dejinta Xisaabta</h2>
+<p class="text-on-surface-variant opacity-80">Habayso khibradaada eKiree si ay kuugu haboonaato.</p>
+</section>
+<!-- Settings Group: Appearance -->
+<section class="space-y-stack-sm">
+<h3 class="font-label-caps text-label-caps text-primary uppercase tracking-widest px-1">Muuqaalka &amp; Dareenka</h3>
+<div class="glass-panel p-stack-md rounded-xl space-y-6 accent-glow">
+<!-- Theme Toggle -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">dark_mode</span>
+<div>
+<p class="font-button-text text-button-text">Habka Habeenka (Dark Mode)</p>
+<p class="text-xs text-on-surface-variant">U badalo habka iftiinka ama gudcurka.</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant rounded-full peer-focus:ring-2 peer-focus:ring-primary-fixed-dim toggle-bg transition-colors"></div>
+<div class="absolute left-[2px] top-[2px] bg-on-background w-5 h-5 rounded-full toggle-dot shadow-sm"></div>
+</label>
+</div>
+<div class="h-[1px] bg-surface-variant w-full"></div>
+<!-- Accent Color -->
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">palette</span>
+<p class="font-button-text text-button-text">Midabka Muhiimka ah</p>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 flex flex-col items-center gap-2 p-3 rounded-lg border-2 border-primary bg-surface-container-high active:scale-95 transition-all">
+<div class="w-8 h-8 rounded-full bg-[#D2691E]"></div>
+<span class="text-xs font-bold">Terracotta</span>
+</button>
+<button class="flex-1 flex flex-col items-center gap-2 p-3 rounded-lg border border-surface-variant hover:bg-surface-variant/50 transition-all">
+<div class="w-8 h-8 rounded-full bg-secondary-container"></div>
+<span class="text-xs">Amber</span>
+</button>
+<button class="flex-1 flex flex-col items-center gap-2 p-3 rounded-lg border border-surface-variant hover:bg-surface-variant/50 transition-all">
+<div class="w-8 h-8 rounded-full bg-tertiary-container"></div>
+<span class="text-xs">Blue</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Settings Group: Accessibility -->
+<section class="space-y-stack-sm">
+<h3 class="font-label-caps text-label-caps text-primary uppercase tracking-widest px-1">Fududaynta Akhriska</h3>
+<div class="glass-panel p-stack-md rounded-xl space-y-8">
+<!-- Font Size Slider -->
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">format_size</span>
+<p class="font-button-text text-button-text">Baaxadda Qoraalka</p>
+</div>
+<span class="text-xs font-bold bg-primary-container/20 text-primary px-2 py-1 rounded">100%</span>
+</div>
+<input class="w-full h-2 rounded-lg cursor-pointer" max="140" min="80" type="range" value="100"/>
+<div class="flex justify-between text-[10px] text-on-surface-variant px-1">
+<span>Yariis</span>
+<span>Caadi</span>
+<span>Weyniis</span>
+</div>
+</div>
+<div class="h-[1px] bg-surface-variant w-full"></div>
+<!-- Dyslexia Toggle -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">visibility</span>
+<div>
+<p class="font-button-text text-button-text">Xarfaha OpenDyslexic</p>
+<p class="text-xs text-on-surface-variant">Farta loogu talagalay fududaynta akhriska.</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant rounded-full toggle-bg transition-colors"></div>
+<div class="absolute left-[2px] top-[2px] bg-on-background w-5 h-5 rounded-full toggle-dot shadow-sm"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Settings Group: Language -->
+<section class="space-y-stack-sm">
+<h3 class="font-label-caps text-label-caps text-primary uppercase tracking-widest px-1">Luqadda</h3>
+<div class="glass-panel p-stack-md rounded-xl">
+<div class="space-y-4">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary">language</span>
+<p class="font-button-text text-button-text">Xulo Luqadda</p>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="relative flex items-center justify-center p-4 rounded-xl border-2 border-primary bg-primary/5 group transition-all">
+<span class="font-bold text-on-surface">Somali</span>
+<span class="absolute top-2 right-2 material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</button>
+<button class="flex items-center justify-center p-4 rounded-xl border border-surface-variant hover:border-outline transition-all">
+<span class="text-on-surface-variant group-hover:text-on-surface">English</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Help -->
+<div class="text-center py-stack-md opacity-60">
+<p class="text-xs italic">eKiree v2.4.0 — Made for Hargeisa</p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface shadow-lg flex justify-around items-center h-20 px-container-margin bg-surface dark:bg-surface shadow-[0_-4px_10px_rgba(210,105,30,0.1)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">Hoy</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="font-label-caps text-label-caps mt-1">Kaydsan</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-caps text-label-caps mt-1">Farriimaha</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-caps text-label-caps mt-1">Dashboard</span>
+</a>
+</nav>
+<script>
+        // Simple Micro-interactions for Accent Color selection
+        const accentButtons = document.querySelectorAll('.grid-cols-2 button, .flex.gap-4 button');
+        
+        accentButtons.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Find siblings and remove active state
+                const parent = this.parentElement;
+                parent.querySelectorAll('button').forEach(b => {
+                    b.classList.remove('border-primary', 'bg-primary/5', 'border-2');
+                    b.classList.add('border-surface-variant');
+                    const icon = b.querySelector('.material-symbols-outlined');
+                    if (icon && icon.textContent === 'check_circle') icon.classList.add('hidden');
+                });
+                
+                // Add active state to clicked button
+                this.classList.remove('border-surface-variant');
+                this.classList.add('border-primary', 'border-2');
+                const icon = this.querySelector('.material-symbols-outlined');
+                if (icon && icon.textContent === 'check_circle') icon.classList.remove('hidden');
+            });
+        });
+
+        // Toggle Switch feedback
+        const toggles = document.querySelectorAll('input[type="checkbox"]');
+        toggles.forEach(t => {
+            t.addEventListener('change', function() {
+                const feedback = this.checked ? 'Enabled' : 'Disabled';
+                console.log(`Setting changed: ${feedback}`);
+            });
+        });
+
+        // Font size slider visual update
+        const slider = document.querySelector('input[type="range"]');
+        const percentageDisplay = document.querySelector('.bg-primary-container\\/20');
+        
+        slider.addEventListener('input', function() {
+            percentageDisplay.textContent = this.value + '%';
+            // In a real app, this would change the root font size
+        });
+    </script>
+</body></html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .upload-dashed {
+            background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='12' ry='12' stroke='%23D2691EFF' stroke-width='2' stroke-dasharray='8%2c 12' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#cae6ff",
+                      "surface-variant": "#353534",
+                      "outline-variant": "#564338",
+                      "on-primary": "#532200",
+                      "on-background": "#e5e2e1",
+                      "surface-container-high": "#2a2a2a",
+                      "on-secondary": "#402d00",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-surface": "#e5e2e1",
+                      "on-secondary-container": "#6d5000",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-low": "#1c1b1b",
+                      "inverse-surface": "#e5e2e1",
+                      "on-tertiary": "#00344f",
+                      "inverse-primary": "#9a4600",
+                      "on-error": "#690005",
+                      "surface-container-highest": "#353534",
+                      "secondary-fixed-dim": "#fbbc00",
+                      "outline": "#a58c7f",
+                      "secondary": "#ffe2ab",
+                      "primary-fixed-dim": "#ffb68d",
+                      "on-tertiary-fixed": "#001e30",
+                      "surface-dim": "#131313",
+                      "secondary-fixed": "#ffdfa0",
+                      "tertiary": "#8dcdff",
+                      "background": "#131313",
+                      "on-error-container": "#ffdad6",
+                      "error": "#ffb4ab",
+                      "on-surface-variant": "#ddc1b3",
+                      "on-primary-container": "#481d00",
+                      "surface-tint": "#ffb68d",
+                      "primary-fixed": "#ffdbc9",
+                      "tertiary-container": "#2299da",
+                      "surface-container": "#201f1f",
+                      "on-primary-fixed-variant": "#763400",
+                      "tertiary-fixed-dim": "#8dcdff",
+                      "surface-bright": "#393939",
+                      "on-secondary-fixed": "#261a00",
+                      "on-secondary-fixed-variant": "#5c4300",
+                      "surface": "#131313",
+                      "secondary-container": "#ffbf00",
+                      "primary-container": "#df7328",
+                      "on-tertiary-container": "#002d45",
+                      "error-container": "#93000a",
+                      "primary": "#ffb68d",
+                      "on-tertiary-fixed-variant": "#004b70",
+                      "on-primary-fixed": "#321200"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-margin": "20px",
+                      "base": "8px",
+                      "stack-sm": "12px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "button-text": ["Plus Jakarta Sans"],
+                      "body-lg": ["\"Source Serif 4\""],
+                      "display-lg-mobile": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-md": ["\"Source Serif 4\""],
+                      "label-caps": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-md text-body-md overflow-x-hidden">
+<!-- Top Navigation Anchor (Manual for Onboarding/Task context) -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md shadow-sm border-b border-surface-variant h-16 flex items-center justify-between px-container-margin">
+<button aria-label="Dib u laabo" class="flex items-center justify-center p-2 rounded-full hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<span class="font-headline-md text-headline-md font-bold text-primary">eKiree</span>
+<button aria-label="Xir" class="flex items-center justify-center p-2 rounded-full hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">close</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-container-margin max-w-2xl mx-auto">
+<!-- Progress Stepper -->
+<div class="mb-stack-lg">
+<div class="flex justify-between items-center mb-4">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Tallaabada 3 ee 5</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">60% Dhammaystiran</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[60%] transition-all duration-700 ease-out shadow-[0_0_8px_rgba(223,115,40,0.5)]"></div>
+</div>
+</div>
+<!-- Header Section -->
+<section class="mb-stack-md">
+<h1 class="font-headline-md text-headline-md text-on-background mb-2">Sawirada &amp; Muuqaalada</h1>
+<p class="text-on-surface-variant font-body-md">Ku dar ugu yaraan 3 sawir oo tayo leh si macaamiishu u arkaan gurigaaga. Sawirada cad waxay caawiyaan kiraynta degdega ah.</p>
+</section>
+<!-- Upload Area -->
+<div class="mb-stack-md">
+<label class="relative group cursor-pointer block" for="file-upload">
+<div class="upload-dashed h-64 w-full rounded-xl flex flex-col items-center justify-center gap-4 transition-all group-active:scale-[0.98] bg-surface-container-low/30 hover:bg-surface-container-low/50">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'wght' 300;">add_a_photo</span>
+</div>
+<div class="text-center">
+<p class="font-button-text text-button-text text-primary mb-1">Riix halkan si aad u geliso sawiro</p>
+<p class="text-xs text-on-surface-variant">PNG, JPG ilaa 10MB</p>
+</div>
+</div>
+<input accept="image/*" class="hidden" id="file-upload" multiple="" type="file"/>
+</label>
+</div>
+<!-- Thumbnail Grid -->
+<section class="mb-stack-lg">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-gutter uppercase tracking-wider">Sawirada la doortay (4)</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-gutter">
+<!-- Thumbnail 1 (Main) -->
+<div class="relative aspect-square rounded-xl overflow-hidden glass-card group">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A cinematic, high-quality photograph of a modern luxury living room in Hargeisa, featuring clean white walls, minimalist wooden furniture, and warm ambient sunlight streaming through a large window. The color palette is dominated by deep charcoal, warm terracotta accents, and soft neutrals, creating a professional real estate portfolio aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRjf39Gl6yrN3LRgzXot1v5pk9MDdq2fTp4VTrzQnWNcb4zthAqi_zZMC4gxwimxLGIsuy637KIQBna-AlUJF_HBpH7qd7c4yJ3X_btbcvNeHMM5JQswESdfLXVzxRhV785GUxrbVWSIMQYiRbVpFBoZmDXuzIGOzFvboP_0XYUotRc35su6Gteu-HRcmxnr-9RfddzM7iHGTy5qdZ9NWCfNmfaca1iNgIhD3XUHOYLgL6pT04e8DaChy-5FhaPdiF71qEX_oLQaE')"></div>
+<div class="absolute top-2 left-2 bg-primary text-on-primary px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-tighter">Koowaad</div>
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+<!-- Thumbnail 2 -->
+<div class="relative aspect-square rounded-xl overflow-hidden glass-card group">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A detailed architectural shot of a sleek, modern kitchen with marble countertops and dark wood cabinetry. The lighting is crisp and clear, emphasizing the premium textures and high-end finishes. The overall mood is sophisticated and clean, reflecting a luxury property listing in a contemporary urban setting, styled with a terracotta and charcoal palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAzO59ZLIt-tUpI_X8Q8zGb9ySfM-G7uEi6kq-q23KqEcsGgFcNiUAM2r0SId9IhuZ8Radk7KUWNIZUoYqRB3Yar8OiEEUryufvUOSv8YEpDx0P3Vuc3H3pc5SJRwOcZ1FliJSaNLtJV2Xz2lYlNql_9c5BK6hvuQI2MBQ659-IEAbIYodRDOLPu3ftA2C0bV-nnJ6F_FNAbFOeT41ZMOqE0hpOOFvla2iqoMbe1a0YRwtdEDBz7-tqrmX1eSeHop_1prlNTvSKhrs')"></div>
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+<!-- Thumbnail 3 -->
+<div class="relative aspect-square rounded-xl overflow-hidden glass-card group">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A wide-angle interior photograph of a spacious master bedroom featuring a large bed with premium linens and a minimalist design. The room is bathed in soft, natural evening light, highlighting the smooth textures of the walls and the elegant furniture. The aesthetic is modern and serene, consistent with high-end real estate marketing." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGhxQtYCkW0lEfbl9HoAVi-QlomAEcddgjAwzM__eg4tJVcmifmIrY0g2J3p_nJeJ13gKB146w1rgOVobo8a2kdQVHAz8Zu_BY7Rq0T9QOJ0TA6w3LxN7JzVyM7AfCHxehQbMa9i6NPUZJjREylaoRelKE0TYqBVQeOWVerwnGYrymeWCT6EUSlnsJ5PlUeOdYnvaaqTmZiQdsk-4dDdekpCs66Lhx9PrLZ2-WGCQh2SNuivcJjd7LfzzYkszs5TnVvcjDUw48Wg8')"></div>
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+<!-- Thumbnail 4 (Video Placeholder) -->
+<div class="relative aspect-square rounded-xl overflow-hidden glass-card group flex items-center justify-center bg-surface-container-high border border-outline-variant">
+<div class="absolute inset-0 bg-cover bg-center opacity-40 blur-[2px]" data-alt="A serene outdoor view of a modern villa exterior at twilight, with warm interior lights glowing through large glass windows. The building has clean architectural lines and is surrounded by a minimalist garden. The visual style is premium and evocative, using a rich palette of terracotta and deep night blues for a sophisticated real estate showcase." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfUljdbcZ8Ujs4luTnuEbb7E-vL8S-on9W8u_JqCngiGg3o7PssJURSVFXMOcrbPE8-kXappUk29Fbn-3kXAgSYyCir64i6rRJRn9r1R-I2bFx4nA0LPewFzRZPJayCdXrRp5ZBrvv9p2o3eLj7yjaYdkw1Fa200yljZINvqMXueU_FXvrlPYEBYXu1iwig-QyIH64DRUOhM2VU2x3agO1KGNELewir3Ezc480KzZzFBnP_o01kc6-B1BS6isXHU03Cs2XuzcgIIw')"></div>
+<div class="z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-3xl">videocam</span>
+<span class="text-[10px] text-on-surface-variant font-bold mt-1">VIDEO</span>
+</div>
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Help Alert -->
+<div class="p-4 bg-primary/5 rounded-xl border border-primary/10 flex gap-4 items-start mb-stack-lg">
+<span class="material-symbols-outlined text-primary mt-0.5">info</span>
+<div>
+<p class="font-button-text text-button-text text-primary text-sm mb-1">Ma u baahan tahay caawimo?</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Haddii aad dhib kala kulanto gelinta sawirada, fadlan la xidhiidh kooxda eKiree ama isticmaal adeegayaga sawir qaadista ee gaarka ah.</p>
+</div>
+</div>
+</main>
+<!-- Bottom Actions Wrapper (Sticky) -->
+<footer class="fixed bottom-0 w-full bg-surface-container-lowest/80 backdrop-blur-xl border-t border-surface-variant p-container-margin z-50">
+<div class="max-w-2xl mx-auto flex items-center gap-4">
+<button class="flex-1 py-4 rounded-xl border border-outline text-on-surface font-button-text text-button-text hover:bg-surface-variant transition-all active:scale-[0.98]">
+                Dib u laabo
+            </button>
+<button class="flex-[2] py-4 rounded-xl bg-primary-container text-on-primary-container font-button-text text-button-text shadow-lg hover:brightness-110 transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+                Sii wad
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for upload area
+        const uploadArea = document.querySelector('.upload-dashed');
+        const fileInput = document.getElementById('file-upload');
+
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('bg-primary/5');
+            uploadArea.style.transform = 'scale(1.01)';
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('bg-primary/5');
+            uploadArea.style.transform = 'scale(1)';
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('bg-primary/5');
+            uploadArea.style.transform = 'scale(1)';
+            alert('Sawirada waa la helay! (Demonstration only)');
+        });
+    </script>
+</body></html>

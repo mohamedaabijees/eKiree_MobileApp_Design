@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree Onboarding - Ballanso Booqasho</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Tactile Press Effect */
+        .btn-press:active {
+            transform: scale(0.98);
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* Glassmorphism for depth */
+        .glass-card {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Subtle floating animation for illustration */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#ddc1b3",
+                      "on-surface": "#e5e2e1",
+                      "primary-fixed-dim": "#ffb68d",
+                      "secondary-fixed-dim": "#fbbc00",
+                      "outline-variant": "#564338",
+                      "on-primary": "#532200",
+                      "background": "#131313",
+                      "on-tertiary": "#00344f",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#5c4300",
+                      "on-secondary-fixed": "#261a00",
+                      "on-tertiary-fixed": "#001e30",
+                      "tertiary-container": "#2299da",
+                      "surface-container-high": "#2a2a2a",
+                      "inverse-primary": "#9a4600",
+                      "surface-container-highest": "#353534",
+                      "surface-container": "#201f1f",
+                      "surface-bright": "#393939",
+                      "surface-container-low": "#1c1b1b",
+                      "on-primary-container": "#481d00",
+                      "on-background": "#e5e2e1",
+                      "on-primary-fixed-variant": "#763400",
+                      "on-tertiary-container": "#002d45",
+                      "error": "#ffb4ab",
+                      "surface-dim": "#131313",
+                      "surface": "#131313",
+                      "error-container": "#93000a",
+                      "outline": "#a58c7f",
+                      "tertiary-fixed-dim": "#8dcdff",
+                      "tertiary": "#8dcdff",
+                      "on-secondary": "#402d00",
+                      "inverse-on-surface": "#313030",
+                      "primary-container": "#df7328",
+                      "surface-variant": "#353534",
+                      "primary": "#ffb68d",
+                      "primary-fixed": "#ffdbc9",
+                      "secondary": "#ffe2ab",
+                      "surface-tint": "#ffb68d",
+                      "secondary-fixed": "#ffdfa0",
+                      "on-secondary-container": "#6d5000",
+                      "tertiary-fixed": "#cae6ff",
+                      "on-tertiary-fixed-variant": "#004b70",
+                      "secondary-container": "#ffbf00",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-error": "#690005",
+                      "on-primary-fixed": "#321200",
+                      "inverse-surface": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "24px",
+                      "gutter": "16px",
+                      "base": "8px",
+                      "stack-sm": "12px",
+                      "container-margin": "20px",
+                      "stack-lg": "48px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "label-caps": ["Plus Jakarta Sans"],
+                      "button-text": ["Plus Jakarta Sans"],
+                      "display-lg-mobile": ["Plus Jakarta Sans"],
+                      "body-md": ["\"Source Serif 4\""],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["\"Source Serif 4\""]
+              },
+              "fontSize": {
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-hidden">
+<!-- Transactional Screen: Navigation Shell Suppressed per Design System -->
+<main class="relative h-screen w-full flex flex-col items-center justify-between px-container-margin py-stack-lg overflow-hidden">
+<!-- Atmospheric Background Element -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[150%] h-[50%] bg-primary-container/10 blur-[120px] rounded-full pointer-events-none -z-10"></div>
+<!-- Top Bar (Minimal Branding) -->
+<header class="w-full flex justify-between items-center z-10">
+<span class="font-display-lg-mobile text-display-lg-mobile text-primary font-bold">eKiree</span>
+<button class="text-on-surface-variant font-button-text hover:text-primary transition-colors">Ka bood</button>
+</header>
+<!-- Central Content (Bento/Card Layout) -->
+<div class="flex-1 flex flex-col items-center justify-center w-full max-w-md gap-stack-lg">
+<!-- Illustration Section -->
+<div class="relative w-full aspect-square flex items-center justify-center">
+<!-- Physical-feeling Depth Rings -->
+<div class="absolute w-[80%] h-[80%] rounded-full border border-outline-variant/30 animate-pulse"></div>
+<div class="absolute w-[60%] h-[60%] rounded-full border border-outline-variant/50"></div>
+<!-- Calendar Illustration Placeholder -->
+<div class="relative z-20 w-48 h-56 glass-card rounded-xl p-base shadow-2xl animate-float flex flex-col">
+<div class="w-full h-12 bg-primary rounded-lg flex items-center justify-between px-base">
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-white/40"></div>
+<div class="w-2 h-2 rounded-full bg-white/40"></div>
+</div>
+<span class="font-label-caps text-white text-[10px]">OKTOOBAR</span>
+</div>
+<div class="grid grid-cols-7 gap-1 p-base mt-2">
+<div class="w-full aspect-square bg-surface-container-highest rounded-sm opacity-20"></div>
+<div class="w-full aspect-square bg-surface-container-highest rounded-sm opacity-20"></div>
+<div class="w-full aspect-square bg-surface-container-highest rounded-sm opacity-20"></div>
+<div class="w-full aspect-square bg-primary-container rounded-sm flex items-center justify-center text-[8px] text-on-primary-container font-bold">14</div>
+<div class="w-full aspect-square bg-surface-container-highest rounded-sm opacity-20"></div>
+<div class="w-full aspect-square bg-surface-container-highest rounded-sm opacity-20"></div>
+<div class="w-full aspect-square bg-surface-container-highest rounded-sm opacity-20"></div>
+</div>
+<div class="mt-auto p-base">
+<div class="h-1 w-full bg-surface-container-highest rounded-full mb-1"></div>
+<div class="h-1 w-2/3 bg-surface-container-highest rounded-full"></div>
+</div>
+<!-- Floating Icon -->
+<div class="absolute -bottom-4 -right-4 w-16 h-16 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center shadow-lg border-4 border-background">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">event_available</span>
+</div>
+</div>
+<!-- Abstract Visual Depth -->
+<div class="absolute -z-10 w-full h-full opacity-40">
+<img class="w-full h-full object-contain" data-alt="A sophisticated dark mode architectural illustration showing a minimalist calendar icon integrated into a modern building facade. The style is 3D isometric with premium textures, utilizing a terracotta and amber color palette against a deep charcoal background. The lighting is soft and ambient with gentle shadows, creating a physical tactile depth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk7O_uvjwros7XaFNsyC70-38Wsd5nVWSMEcSWj4XluOBYXR7fxGFVxaTJyx04tjm6zj3d1R1TcUHpzxYE60Sv-0BYAas4-xIcOx7h-DZqaJoY3_ctn0UWo1LYTlNpdy3JRoQ3ZsyUIdUatDE24qHSCpbE_p5SDHOiDgje6vx6W43U-c1kLtLVO1ARhOeyULH52Uhksil-lc0v_zgZiOVccuG_VqRi9SDMxKYBYrPhfcAJnabO_4MF2NTWdp9brefBWTtkpQPAArQ"/>
+</div>
+</div>
+<!-- Copy Section -->
+<div class="text-center flex flex-col gap-base">
+<h1 class="font-headline-md text-headline-md text-on-surface">Si fudud u ballanso booqasho</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[280px] mx-auto leading-relaxed">
+                    Adigoo isticmaalaya abka, waxaad dooran kartaa wakhtiga kugu habboon si aad guriga u soo eegto.
+                </p>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="w-full max-w-md flex flex-col items-center gap-stack-md">
+<!-- Progress Indicator (Last dot active) -->
+<div class="flex gap-2">
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-6 h-2 rounded-full bg-primary-container transition-all duration-500"></div>
+</div>
+<!-- Primary Action -->
+<button class="w-full bg-primary-container text-on-primary-container font-button-text text-button-text py-4 rounded-xl shadow-lg btn-press flex items-center justify-center gap-2 group transition-all">
+                Bilow
+                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</main>
+<script>
+        // Micro-interaction: Subtle parallax effect on illustration based on device orientation or mouse
+        document.addEventListener('mousemove', (e) => {
+            const amount = 15;
+            const x = (e.clientX / window.innerWidth - 0.5) * amount;
+            const y = (e.clientY / window.innerHeight - 0.5) * amount;
+            
+            const illustration = document.querySelector('.animate-float');
+            if (illustration) {
+                illustration.style.transform = `translate(${x}px, ${y}px)`;
+            }
+        });
+
+        // Handle button click for transition effect
+        const startBtn = document.querySelector('button.bg-primary-container');
+        startBtn.addEventListener('click', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            setTimeout(() => {
+                // Future navigation logic would go here
+                console.log('Navigating to dashboard...');
+            }, 500);
+        });
+    </script>
+</body></html>

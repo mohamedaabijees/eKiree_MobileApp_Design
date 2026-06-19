@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .profile-gradient {
+            background: linear-gradient(180deg, rgba(210, 105, 30, 0.15) 0%, rgba(19, 19, 19, 0) 100%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#cae6ff",
+                        "surface-variant": "#353534",
+                        "outline-variant": "#564338",
+                        "on-primary": "#532200",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary": "#402d00",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-surface": "#e5e2e1",
+                        "on-secondary-container": "#6d5000",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-surface": "#e5e2e1",
+                        "on-tertiary": "#00344f",
+                        "inverse-primary": "#9a4600",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#353534",
+                        "secondary-fixed-dim": "#fbbc00",
+                        "outline": "#a58c7f",
+                        "secondary": "#ffe2ab",
+                        "primary-fixed-dim": "#ffb68d",
+                        "on-tertiary-fixed": "#001e30",
+                        "surface-dim": "#131313",
+                        "secondary-fixed": "#ffdfa0",
+                        "tertiary": "#8dcdff",
+                        "background": "#131313",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#ddc1b3",
+                        "on-primary-container": "#481d00",
+                        "surface-tint": "#ffb68d",
+                        "primary-fixed": "#ffdbc9",
+                        "tertiary-container": "#2299da",
+                        "surface-container": "#201f1f",
+                        "on-primary-fixed-variant": "#763400",
+                        "tertiary-fixed-dim": "#8dcdff",
+                        "surface-bright": "#393939",
+                        "on-secondary-fixed": "#261a00",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "surface": "#131313",
+                        "secondary-container": "#ffbf00",
+                        "primary-container": "#df7328",
+                        "on-tertiary-container": "#002d45",
+                        "error-container": "#93000a",
+                        "primary": "#ffb68d",
+                        "on-tertiary-fixed-variant": "#004b70",
+                        "on-primary-fixed": "#321200"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-margin": "20px",
+                        "base": "8px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "button-text": ["Plus Jakarta Sans"],
+                        "body-lg": ["\"Source Serif 4\""],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["\"Source Serif 4\""],
+                        "label-caps": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-md text-body-md selection:bg-primary/30">
+<!-- Top AppBar (from Shared Components) -->
+<header class="fixed top-0 w-full z-50 bg-background dark:bg-background border-b border-surface-variant dark:border-surface-variant shadow-sm flex justify-between items-center px-container-margin h-16">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">menu</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary">eKiree</h1>
+</div>
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">search</button>
+</header>
+<main class="pt-20 pb-32 px-container-margin max-w-2xl mx-auto profile-gradient">
+<!-- Profile Header Section -->
+<section class="flex flex-col items-center text-center mt-stack-md mb-stack-lg">
+<div class="relative mb-stack-sm">
+<div class="w-28 h-28 rounded-full border-2 border-primary p-1">
+<img class="w-full h-full rounded-full object-cover shadow-2xl" data-alt="A professional studio portrait of a Somali man named Axmed Cali with a friendly expression. He is wearing a clean-cut charcoal grey traditional outfit. The lighting is soft and cinematic, highlighting architectural details in a modern Hargeisa office in the background. The aesthetic is premium, high-contrast, and sophisticated, matching a dark mode UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKCg76kgnenDNVSGidkbUJhv1FG8afgkDfPY7LEQYf_euYtRs3NmM6-eXueOdn8WRQ_ICLYyC_SrcHpOTn5iHHV22VbQ3-_XrlIWmHPORf_Vny-MizTkHG7wP6BznJpdlCrJouQ1aFddDSEBgvE_4Q-NcT5PS0H1oQzlV2J98_IVH85cnUGWyEeOXmiZp9Oc1lL1wDh23-bkOhZqRF_LVPTDJ3J2Mvw8ifKUA1WAGQQF1wDH4ce6RDPHuecozS893LpBtnUa4L9DU"/>
+</div>
+<button class="absolute bottom-1 right-1 bg-primary text-on-primary w-8 h-8 rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-surface">Axmed Cali</h2>
+<div class="flex items-center justify-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Hargeisa, Somaliland</span>
+</div>
+<div class="mt-stack-sm inline-flex items-center px-4 py-1.5 rounded-full bg-primary-container/20 border border-primary/20">
+<span class="text-primary font-label-caps text-label-caps">MILKIILAHA GURIGA</span>
+</div>
+</section>
+<!-- Stats Grid (Bento Style) -->
+<div class="grid grid-cols-2 gap-stack-sm mb-stack-lg">
+<div class="glass-card p-stack-sm rounded-xl flex flex-col items-center justify-center text-center">
+<span class="text-primary font-headline-md text-headline-md">12</span>
+<span class="text-on-surface-variant font-label-caps text-label-caps">Guryaha</span>
+</div>
+<div class="glass-card p-stack-sm rounded-xl flex flex-col items-center justify-center text-center">
+<span class="text-primary font-headline-md text-headline-md">4.8</span>
+<span class="text-on-surface-variant font-label-caps text-label-caps">Qiimeynta</span>
+</div>
+</div>
+<!-- Options List -->
+<nav class="space-y-3">
+<!-- Account Info -->
+<button class="w-full glass-card p-stack-md rounded-xl flex items-center gap-4 hover:bg-surface-container-high transition-colors group active:scale-[0.98]">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-headline-md text-[18px] text-on-surface group-hover:text-primary transition-colors">Xogta xisaabta</p>
+<p class="text-on-surface-variant text-[14px]">Maamul macluumaadkaaga shakhsiga ah</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<!-- My Properties -->
+<button class="w-full glass-card p-stack-md rounded-xl flex items-center gap-4 hover:bg-surface-container-high transition-colors group active:scale-[0.98]">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">real_estate_agent</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-headline-md text-[18px] text-on-surface group-hover:text-primary transition-colors">Guryahayga</p>
+<p class="text-on-surface-variant text-[14px]">Eeg oo maamul guryaha aad kiraynayso</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<!-- Language -->
+<div class="w-full glass-card p-stack-md rounded-xl flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">language</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-headline-md text-[18px] text-on-surface">Luuqadda</p>
+<p class="text-on-surface-variant text-[14px]">Dooro luuqadda aad door bidayso</p>
+</div>
+<div class="flex gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="px-3 py-1 rounded bg-primary text-on-primary font-label-caps text-[10px]">SO</button>
+<button class="px-3 py-1 rounded text-on-surface-variant font-label-caps text-[10px] hover:text-on-surface">EN</button>
+</div>
+</div>
+<!-- Theme Toggle -->
+<div class="w-full glass-card p-stack-md rounded-xl flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-headline-md text-[18px] text-on-surface">Mawduuca</p>
+<p class="text-on-surface-variant text-[14px]">Madow ama Caddaan</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Help -->
+<button class="w-full glass-card p-stack-md rounded-xl flex items-center gap-4 hover:bg-surface-container-high transition-colors group active:scale-[0.98]">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">help</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-headline-md text-[18px] text-on-surface group-hover:text-primary transition-colors">Caawimo</p>
+<p class="text-on-surface-variant text-[14px]">Xarunta caawinta iyo xiriirka</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+</nav>
+<!-- Logout -->
+<button class="w-full mt-stack-lg border border-error/30 text-error font-button-text text-button-text py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-error/5 transition-colors active:scale-95">
+<span class="material-symbols-outlined">logout</span>
+            Ka bax
+        </button>
+</main>
+<!-- Bottom Navigation Bar (from Shared Components) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface dark:bg-surface shadow-lg flex justify-around items-center h-20 px-container-margin w-full shadow-[0_-4px_10px_rgba(210,105,30,0.1)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps">Hoy</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="font-label-caps text-label-caps">Kaydsan</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-caps text-label-caps">Farriimaha</span>
+</a>
+<!-- Active Tab: Dashboard (closely matches user profile/settings) -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary hover:text-primary-fixed-dim transition-colors active:inner-shadow-sm scale-98 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-caps text-label-caps">Dashboard</span>
+</a>
+</nav>
+<script>
+        // Simple Theme Toggle Simulation (UI Only for this demo)
+        document.querySelector('input[type="checkbox"]').addEventListener('change', function(e) {
+            if(!e.target.checked) {
+                document.documentElement.classList.remove('dark');
+            } else {
+                document.documentElement.classList.add('dark');
+            }
+        });
+
+        // Add some interaction for buttons
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Tactical feedback logic can go here
+            });
+        });
+    </script>
+</body></html>

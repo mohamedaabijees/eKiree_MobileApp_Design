@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree | Maamulka Milkiilaha</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#002d45",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "secondary-fixed-dim": "#fbbc00",
+                    "tertiary": "#8dcdff",
+                    "surface-bright": "#393939",
+                    "inverse-primary": "#9a4600",
+                    "surface-variant": "#353534",
+                    "error-container": "#93000a",
+                    "surface-container-low": "#1c1b1b",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#df7328",
+                    "on-secondary-container": "#6d5000",
+                    "on-tertiary": "#00344f",
+                    "surface": "#131313",
+                    "outline-variant": "#564338",
+                    "surface-container-high": "#2a2a2a",
+                    "inverse-on-surface": "#313030",
+                    "error": "#ffb4ab",
+                    "primary": "#ffb68d",
+                    "on-primary-container": "#481d00",
+                    "tertiary-container": "#2299da",
+                    "surface-tint": "#ffb68d",
+                    "on-secondary": "#402d00",
+                    "primary-fixed-dim": "#ffb68d",
+                    "secondary": "#ffe2ab",
+                    "on-surface-variant": "#ddc1b3",
+                    "secondary-fixed": "#ffdfa0",
+                    "outline": "#a58c7f",
+                    "on-surface": "#e5e2e1",
+                    "background": "#131313",
+                    "surface-container-highest": "#353534",
+                    "primary-fixed": "#ffdbc9",
+                    "on-secondary-fixed": "#261a00",
+                    "on-tertiary-fixed": "#001e30",
+                    "tertiary-fixed-dim": "#8dcdff",
+                    "on-error": "#690005",
+                    "on-tertiary-fixed-variant": "#004b70",
+                    "secondary-container": "#ffbf00",
+                    "on-primary-fixed-variant": "#763400",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-dim": "#131313",
+                    "surface-container": "#201f1f",
+                    "on-primary": "#532200",
+                    "on-primary-fixed": "#321200",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#cae6ff",
+                    "on-background": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "gutter": "16px",
+                    "container-margin": "20px",
+                    "stack-lg": "48px",
+                    "stack-md": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "button-text": ["Plus Jakarta Sans"],
+                    "body-md": ["Source Serif 4"],
+                    "label-caps": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Source Serif 4"]
+            },
+            "fontSize": {
+                    "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-glow {
+            box-shadow: 0 0 15px rgba(210, 105, 30, 0.3);
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+        @media (min-width: 768px) {
+            .bento-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden pb-24">
+<!-- Top Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-background flex justify-between items-center px-container-margin py-base">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary font-bold">eKiree</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer">search</span>
+<div class="w-10 h-10 rounded-full border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a Somali real estate owner in a business suit, looking confident and friendly. The background is a blurred high-end office in Hargeisa with warm sunlight filtering through large windows. The image has a rich, dark heritage aesthetic with premium lighting and deep color saturation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8t4sq4vVZEMOjwdklxbSVICscEFqHCRiid_Dr_jt0TFDF-Bez10Wy3dEimky_hdQMK4oqua87TWEXvmJmygaLtCIY82CzTxFqjvBh_UcGpmr0-FYIXigMTKpeMrKkCCHSv3dnV55fUa7faNqmjlW63zRctgMB2Ao_GrbbijgdI2T8KR3LlKo98cHd5pCBkZsNA3yP8kw5_8Aexj7s2bAWkfTvazCc8zd9IycwJ8x055EZnOGF3gzCZagm4EuaTqRSdgZT-3I7T28"/>
+</div>
+</div>
+</nav>
+<main class="px-container-margin mt-stack-md">
+<!-- Header Section -->
+<header class="mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-1">Maamulka Milkiilaha</h2>
+<p class="text-on-surface-variant font-body-md opacity-80">Kusoo dhawaada dashboard-kaaga, eeg xogta guryahaaga.</p>
+</header>
+<!-- Stats Bento Row -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-stack-lg">
+<!-- Stat 1 -->
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant shadow-lg flex flex-col justify-between h-40 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-primary uppercase">Guryaha firfircoon</p>
+<h3 class="font-display-lg text-display-lg mt-2">12</h3>
+</div>
+<div class="flex items-center text-primary-container text-sm">
+<span class="material-symbols-outlined text-sm mr-1">trending_up</span>
+<span>+2 todobaadkan</span>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant shadow-lg flex flex-col justify-between h-40 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">person_search</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-primary uppercase">Baaritaano cusub</p>
+<h3 class="font-display-lg text-display-lg mt-2">48</h3>
+</div>
+<div class="flex items-center text-secondary-container text-sm">
+<span class="material-symbols-outlined text-sm mr-1">bolt</span>
+<span>Firfircoon hadda</span>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant shadow-lg flex flex-col justify-between h-40 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">event_available</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-primary uppercase">Booqashooyin sugan</p>
+<h3 class="font-display-lg text-display-lg mt-2">07</h3>
+</div>
+<div class="flex items-center text-tertiary text-sm">
+<span class="material-symbols-outlined text-sm mr-1">schedule</span>
+<span>Maanta &amp; Berri</span>
+</div>
+</div>
+</section>
+<!-- Property Management List -->
+<section class="mb-stack-lg">
+<div class="flex justify-between items-end mb-stack-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Guryahaaga</h3>
+<button class="text-primary font-button-text text-button-text flex items-center hover:underline">
+                    Eeg dhamaantood <span class="material-symbols-outlined ml-1">chevron_right</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Property Card 1 -->
+<div class="bg-surface-container p-4 rounded-xl flex gap-4 items-center border border-transparent hover:border-outline-variant transition-all cursor-pointer group">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A modern villa exterior in Hargeisa with clean white walls and terracotta accents. The image is taken at twilight with warm interior lights glowing through large windows. Professional architectural photography style with a focus on symmetry and high-end materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQCWhLK8vlOegdLUJHzWFFiEOArcOUu4wkho1dtQY1I9fLZJ-mRNsOhuD2fCOcaYajcyXPQfQs93jerxRkTpUju0WVv3L118Q4NTU7bUmu6-WpvrOamGIjSk2-PKtfbN8m9AeGaxewemoNKqIesf-gTIbD3ZBuhKF90l6RraNyBBoHIwrmquX0G7-ue8GXWvotVy-JdvyKJSKRdoRmLEhskXH2zoiRxfnotAPWBeZTFAhDKP0QuIu6U5zP3schi4ZTjTMKQ_ZCW7Q"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">DEGMADA IBRAAHIM KOODBUUR</p>
+<h4 class="font-headline-md text-headline-md text-on-surface text-lg leading-tight">Villa Modern ah</h4>
+</div>
+<span class="bg-green-900/30 text-green-400 px-3 py-1 rounded-full text-xs font-bold border border-green-800">LIVE</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-primary font-bold">$1,200 <small class="text-on-surface-variant font-normal">/bishii</small></span>
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border-2 border-surface bg-surface-variant"></div>
+<div class="w-6 h-6 rounded-full border-2 border-surface bg-surface-variant"></div>
+<div class="w-6 h-6 rounded-full border-2 border-surface bg-primary-container flex items-center justify-center text-[10px] text-white">+5</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="bg-surface-container p-4 rounded-xl flex gap-4 items-center border border-transparent hover:border-outline-variant transition-all cursor-pointer group">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A luxury apartment interior in Hargeisa featuring rich wooden flooring, dark gray walls, and large windows with a view of the city skyline at night. The lighting is moody and sophisticated, highlighting high-end furniture. The aesthetic is contemporary African luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_EqwjfiSqGWud-PzBZ6Fw6_xJyMtv6aGAmX7pFOQ0uEq2tPzz92DZD4qzolTBz8z6OL8mp5njkm9eWOBGJMvGCVh-VtjWWJfLjFOltl1kNdWSj3eNClIvqks_NUH0YDQVB2FUKhNCFpoHDmjRWNVvInnx3pAizMB-eAP1dpSuEhSw8VumcKShbe6H1EMVMi94sqxkB-zXZhOfmLL1Ie-hndZiTgtXtGAN6eb2TY89bCJOTcEan85f6oPC4k8KbTYGwDrxlE019kg"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">DEGMADA 26 MAY</p>
+<h4 class="font-headline-md text-headline-md text-on-surface text-lg leading-tight">Apartment raaxo leh</h4>
+</div>
+<span class="bg-secondary-container/20 text-secondary-fixed-dim px-3 py-1 rounded-full text-xs font-bold border border-secondary-fixed-dim/30">PENDING</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-primary font-bold">$850 <small class="text-on-surface-variant font-normal">/bishii</small></span>
+<span class="text-on-surface-variant text-xs italic">Reviewing applications</span>
+</div>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="bg-surface-container p-4 rounded-xl flex gap-4 items-center border border-transparent hover:border-outline-variant transition-all cursor-pointer group">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A traditional yet modernized Somali townhouse exterior. The stone walls are beautifully lit by warm spotlights against the dark night sky. The property feels secure and prestigious. High contrast photography with deep blacks and warm amber tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNL7etoyVbhKDGXnFpVJ7RDHdsfeK5EeQB16E9kEnwuMOEQ3KwCwCrAiRFKSgq3944a2xNdh5tJr2BD2llepaHqIY6IkMFJ8yz-pBB-Ho8DX_fbAWN4ctUfHVVLyZO8GDVJGDa0kpAObfbfrVnz3tLvFjOs-vHEw54Q7nscPh4ByYgfPcHHWuqFTmorm05V3hvV7gu00J9pKDspU0FfIy9Qe9qLvgf7390ZhV91SHAiQCufnsYFjoxUbZT4Hgk0w5Tl2OtciwyGFM"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">DEGMADA AXMED DHAGAX</p>
+<h4 class="font-headline-md text-headline-md text-on-surface text-lg leading-tight">Guri weyn oo qoys</h4>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-xs font-bold border border-outline">OCCUPIED</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-primary font-bold">$1,500 <small class="text-on-surface-variant font-normal">/bishii</small></span>
+<span class="text-on-surface-variant text-xs">Heshiisku wuxuu ku eg yahay: Jan 2025</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed right-6 bottom-24 w-16 h-16 bg-primary-container text-on-primary-container rounded-full shadow-2xl flex items-center justify-center transition-transform active:scale-95 z-[60] border-4 border-surface">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'wght' 600;">add</span>
+<!-- Tooltip or Label could go here, but prompt asks for FAB to 'Add Property' -->
+</button>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface-container shadow-lg border-t border-outline-variant flex justify-around items-center px-4 py-3">
+<!-- Hoy (Home) -->
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest cursor-pointer p-2 rounded-lg">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">Hoy</span>
+</div>
+<!-- Maamulka (Management/Dashboard) - ACTIVE -->
+<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active-glow cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-caps text-label-caps mt-1">Maamulka</span>
+</div>
+<!-- Farriimaha (Messages) -->
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest cursor-pointer p-2 rounded-lg relative">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-caps text-label-caps mt-1">Farriimaha</span>
+<div class="absolute top-1 right-2 w-2 h-2 bg-primary rounded-full"></div>
+</div>
+<!-- Xisaabta (Account) -->
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest cursor-pointer p-2 rounded-lg">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-label-caps mt-1">Xisaabta</span>
+</div>
+</nav>
+<!-- Micro-interaction Script -->
+<script>
+        document.querySelectorAll('.active-glow').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.style.transform = 'scale(0.95)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = 'scale(1)';
+            });
+        });
+
+        // Simple scroll effect for top nav
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.classList.add('bg-opacity-95');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.remove('bg-opacity-95');
+            }
+        });
+    </script>
+</body></html>

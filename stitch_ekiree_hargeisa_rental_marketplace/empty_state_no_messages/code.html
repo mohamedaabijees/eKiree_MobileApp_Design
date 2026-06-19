@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Farriimaha - eKiree</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#cae6ff",
+                    "surface-variant": "#353534",
+                    "outline-variant": "#564338",
+                    "on-primary": "#532200",
+                    "on-background": "#e5e2e1",
+                    "surface-container-high": "#2a2a2a",
+                    "on-secondary": "#402d00",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-surface": "#e5e2e1",
+                    "on-secondary-container": "#6d5000",
+                    "inverse-on-surface": "#313030",
+                    "surface-container-low": "#1c1b1b",
+                    "inverse-surface": "#e5e2e1",
+                    "on-tertiary": "#00344f",
+                    "inverse-primary": "#9a4600",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#353534",
+                    "secondary-fixed-dim": "#fbbc00",
+                    "outline": "#a58c7f",
+                    "secondary": "#ffe2ab",
+                    "primary-fixed-dim": "#ffb68d",
+                    "on-tertiary-fixed": "#001e30",
+                    "surface-dim": "#131313",
+                    "secondary-fixed": "#ffdfa0",
+                    "tertiary": "#8dcdff",
+                    "background": "#131313",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "on-surface-variant": "#ddc1b3",
+                    "on-primary-container": "#481d00",
+                    "surface-tint": "#ffb68d",
+                    "primary-fixed": "#ffdbc9",
+                    "tertiary-container": "#2299da",
+                    "surface-container": "#201f1f",
+                    "on-primary-fixed-variant": "#763400",
+                    "tertiary-fixed-dim": "#8dcdff",
+                    "surface-bright": "#393939",
+                    "on-secondary-fixed": "#261a00",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "surface": "#131313",
+                    "secondary-container": "#ffbf00",
+                    "primary-container": "#df7328",
+                    "on-tertiary-container": "#002d45",
+                    "error-container": "#93000a",
+                    "primary": "#ffb68d",
+                    "on-tertiary-fixed-variant": "#004b70",
+                    "on-primary-fixed": "#321200"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-margin": "20px",
+                    "base": "8px",
+                    "stack-sm": "12px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "button-text": ["Plus Jakarta Sans"],
+                    "body-lg": ["\"Source Serif 4\""],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["\"Source Serif 4\""],
+                    "label-caps": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .empty-state-gradient {
+            background: radial-gradient(circle at center, rgba(210, 105, 30, 0.08) 0%, transparent 70%);
+        }
+        .tactile-depress:active {
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.4);
+            transform: scale(0.98);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md overflow-hidden bg-background">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-background border-b border-surface-variant shadow-sm flex justify-between items-center px-container-margin h-16 w-full max-w-full">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform" data-icon="menu">menu</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">eKiree</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform" data-icon="search">search</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="relative h-screen w-full flex flex-col items-center justify-center pt-16 pb-20 px-container-margin overflow-hidden">
+<!-- Ambient Decorative Background -->
+<div class="absolute inset-0 empty-state-gradient pointer-events-none"></div>
+<!-- Animated Background Element (Subtle) -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full opacity-20 pointer-events-none">
+
+</div>
+<!-- Empty State Container -->
+<div class="relative z-10 flex flex-col items-center text-center max-w-md animate-in fade-in slide-in-from-bottom-4 duration-1000">
+<!-- Illustration Area -->
+<div class="relative mb-stack-lg">
+<!-- Outer glow circle -->
+<div class="absolute inset-0 bg-primary/10 blur-3xl rounded-full scale-150"></div>
+<!-- Physical-feeling Chat Bubble Illustration -->
+<div class="relative w-48 h-48 bg-surface-container-high rounded-[2.5rem] flex items-center justify-center shadow-2xl border border-white/5 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent"></div>
+<!-- Icon with Material Symbol -->
+<div class="flex items-center justify-center w-24 h-24 rounded-full bg-primary-container text-on-primary-container shadow-inner">
+<span class="material-symbols-outlined text-[64px] leading-none" data-icon="chat_bubble" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+</div>
+<!-- Decorative Floating Bits -->
+<div class="absolute top-6 right-8 w-3 h-3 rounded-full bg-secondary shadow-lg animate-pulse"></div>
+<div class="absolute bottom-10 left-10 w-2 h-2 rounded-full bg-outline-variant"></div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="space-y-stack-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">
+                    Farriimo ma jiraan
+                </h2>
+<p class="font-body-md text-on-surface-variant px-4">
+                    Markaad la hadasho milkiile, halkan ayaad ka heli doontaa. Wixii faahfaahin ah ee ku saabsan guryaha aad xiisaynayso halkan ayaa lagugu soo wargelin doonaa.
+                </p>
+</div>
+<!-- Primary Action (Optional but helps flow) -->
+<div class="mt-stack-lg w-full">
+<button class="w-full bg-primary text-on-primary font-button-text text-button-text py-4 px-8 rounded-xl shadow-lg transition-all active:scale-[0.98] hover:opacity-90 tactile-depress">
+                    Baadh Guryaha Kirada ah
+                </button>
+<button class="mt-stack-sm w-full bg-transparent border border-outline-variant text-primary font-button-text text-button-text py-4 px-8 rounded-xl transition-all hover:bg-surface-variant">
+                    Kaalmada (Help)
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface rounded-t-xl shadow-lg flex justify-around items-center h-20 px-container-margin w-full bg-surface shadow-[0_-4px_10px_rgba(210,105,30,0.1)]">
+<!-- Hoy (Home) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:scale-98 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-caps text-label-caps mt-1">Hoy</span>
+</a>
+<!-- Kaydsan (Saved) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:scale-98 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-label-caps text-label-caps mt-1">Kaydsan</span>
+</a>
+<!-- Farriimaha (Messages) - ACTIVE -->
+<a class="flex flex-col items-center justify-center text-secondary font-bold active:scale-98 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<span class="font-label-caps text-label-caps mt-1">Farriimaha</span>
+</a>
+<!-- Dashboard -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-fixed-dim transition-colors active:scale-98 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-caps text-label-caps mt-1">Dashboard</span>
+</a>
+</nav>
+<!-- Background Content for Image Context (Hidden/Blurred) -->
+<div class="fixed inset-0 -z-10 opacity-5 grayscale pointer-events-none">
+<div class="grid grid-cols-2 gap-4 p-4">
+<div class="h-64 bg-surface-container rounded-xl shadow-sm" data-alt="High-resolution architectural photograph of a modern, white-washed villa in Hargeisa, Somaliland, featuring traditional Somali design elements blended with contemporary minimalist aesthetics. The scene is shot during the golden hour with long, warm shadows and a deep blue sky. The property is surrounded by a low-profile stone wall and sparse desert greenery." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAy1JzJQI79vE5syH6dJYVWHyzl3K88g06vM2x3yGCoEnN9P9TpQnJjLn9xxXummx7gqsUC33B6A3Rsvjy1uq0742mpZqxRPWh08i7uwIchYRZ5wL7cxM6z-fC6sJnhDF4nWYAwTtw8pUN51xLfofKW22hH2vkZ3sHx4phozAU0HJf10yRbIshXPM5uLFGD0_y2ynnIyEyqFA9pxTVrXzBVrphdc4ghYik7Fu7uaD2k7MHZCbxjyoSmy4-xE3ziTYNOUsquOD7Ck-U')"></div>
+<div class="h-64 bg-surface-container rounded-xl shadow-sm" data-alt="A luxurious interior living space in a premium Somaliland apartment, showcasing high-end mahogany furniture, large panoramic windows overlooking the Hargeisa skyline, and soft ambient lighting. The color palette is composed of rich terracottas, deep blacks, and warm ambers, reflecting a sense of stability and premium cultural resonance." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB7NZcIQm-igKzhGMI05PNE92U5JEThKUqYAQ9HSteCi44Mdsjx_PnPkT7RdSpnmORmnsfRpKs7VdBM3QD9QRnsL3BClx-RmIqXA9x_1_jQ9CeHUwdk9Hkb7vcq2o4Oy-4nSqmMRh1QNaGrhCg8tLIaCngViEpGnpVDYKElWjjl8NH3-xqPiVoJTMeaHWWkBCP5PHvD4U8F4thrB2gelreip36YV4rYa_PEH34TaL8qxbP1XLkeZyWKdGDnLgzE9mtJTq9ChxjWKzw')"></div>
+</div>
+</div>
+<script>
+        // Micro-interaction for the central illustration
+        document.addEventListener('mousemove', (e) => {
+            const illustration = document.querySelector('.relative.w-48.h-48');
+            if (!illustration) return;
+            
+            const rect = illustration.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            
+            illustration.style.transform = `perspective(1000px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg)`;
+        });
+
+        document.addEventListener('mouseleave', () => {
+            const illustration = document.querySelector('.relative.w-48.h-48');
+            if (illustration) illustration.style.transform = `perspective(1000px) rotateY(0deg) rotateX(0deg)`;
+        });
+    </script>
+</body></html>

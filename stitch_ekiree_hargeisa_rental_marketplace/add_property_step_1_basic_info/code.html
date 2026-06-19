@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree - Kudar Guri Cusub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .step-transition {
+            transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .input-focus-effect:focus-within {
+            border-color: #ffb68d;
+            box-shadow: 0 0 0 1px #ffb68d;
+        }
+
+        /* Hide scrollbar for clean aesthetic */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353534;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#cae6ff",
+                      "surface-variant": "#353534",
+                      "outline-variant": "#564338",
+                      "on-primary": "#532200",
+                      "on-background": "#e5e2e1",
+                      "surface-container-high": "#2a2a2a",
+                      "on-secondary": "#402d00",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-surface": "#e5e2e1",
+                      "on-secondary-container": "#6d5000",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-low": "#1c1b1b",
+                      "inverse-surface": "#e5e2e1",
+                      "on-tertiary": "#00344f",
+                      "inverse-primary": "#9a4600",
+                      "on-error": "#690005",
+                      "surface-container-highest": "#353534",
+                      "secondary-fixed-dim": "#fbbc00",
+                      "outline": "#a58c7f",
+                      "secondary": "#ffe2ab",
+                      "primary-fixed-dim": "#ffb68d",
+                      "on-tertiary-fixed": "#001e30",
+                      "surface-dim": "#131313",
+                      "secondary-fixed": "#ffdfa0",
+                      "tertiary": "#8dcdff",
+                      "background": "#131313",
+                      "on-error-container": "#ffdad6",
+                      "error": "#ffb4ab",
+                      "on-surface-variant": "#ddc1b3",
+                      "on-primary-container": "#481d00",
+                      "surface-tint": "#ffb68d",
+                      "primary-fixed": "#ffdbc9",
+                      "tertiary-container": "#2299da",
+                      "surface-container": "#201f1f",
+                      "on-primary-fixed-variant": "#763400",
+                      "tertiary-fixed-dim": "#8dcdff",
+                      "surface-bright": "#393939",
+                      "on-secondary-fixed": "#261a00",
+                      "on-secondary-fixed-variant": "#5c4300",
+                      "surface": "#131313",
+                      "secondary-container": "#ffbf00",
+                      "primary-container": "#df7328",
+                      "on-tertiary-container": "#002d45",
+                      "error-container": "#93000a",
+                      "primary": "#ffb68d",
+                      "on-tertiary-fixed-variant": "#004b70",
+                      "on-primary-fixed": "#321200"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-margin": "20px",
+                      "base": "8px",
+                      "stack-sm": "12px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "button-text": ["Plus Jakarta Sans"],
+                      "body-lg": ["\"Source Serif 4\""],
+                      "display-lg-mobile": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-md": ["\"Source Serif 4\""],
+                      "label-caps": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden">
+<!-- Top Navigation Anchor (Suppressing BottomNav for Transactional Flow) -->
+<header class="fixed top-0 w-full z-50 bg-background border-b border-surface-variant shadow-sm flex justify-between items-center px-container-margin h-16 max-w-full">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform text-primary">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<span class="font-headline-md text-headline-md font-bold text-primary">eKiree</span>
+</div>
+<div class="text-on-surface-variant font-label-caps text-label-caps">
+            Tallaabada 1 ee 5
+        </div>
+</header>
+<!-- Progress Bar Section -->
+<div class="fixed top-16 w-full h-1 bg-surface-container z-50">
+<div class="h-full bg-primary-container step-transition" style="width: 20%;"></div>
+</div>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-32 px-container-margin w-full max-w-2xl mx-auto">
+<div class="space-y-stack-md">
+<!-- Header Identity -->
+<div class="space-y-base">
+<h1 class="font-headline-md text-headline-md font-bold text-on-background">Macluumaadka Guud</h1>
+<p class="text-on-surface-variant font-body-md text-body-md">Fadlan geli faahfaahinta aasaasiga ah ee guriga aad kireynayso si macaamiishu u fahmaan.</p>
+</div>
+<!-- Form Container -->
+<form class="space-y-stack-md" id="property-form">
+<!-- Property Type Selection (Physical Objects Pattern) -->
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase">Nooca Guriga</label>
+<div class="grid grid-cols-2 gap-gutter">
+<label class="relative flex flex-col items-center justify-center p-stack-md rounded-xl border border-surface-variant bg-surface-container hover:bg-surface-bright transition-colors cursor-pointer group">
+<input class="absolute opacity-0" name="property_type" type="radio" value="villa"/>
+<span class="material-symbols-outlined text-primary mb-2 text-3xl" data-icon="villa">villa</span>
+<span class="font-button-text text-button-text">Villa</span>
+<div class="absolute inset-0 rounded-xl border-2 border-primary opacity-0 group-has-[:checked]:opacity-100 transition-opacity"></div>
+</label>
+<label class="relative flex flex-col items-center justify-center p-stack-md rounded-xl border border-surface-variant bg-surface-container hover:bg-surface-bright transition-colors cursor-pointer group">
+<input class="absolute opacity-0" name="property_type" type="radio" value="apartment"/>
+<span class="material-symbols-outlined text-primary mb-2 text-3xl" data-icon="apartment">apartment</span>
+<span class="font-button-text text-button-text">Apartment</span>
+<div class="absolute inset-0 rounded-xl border-2 border-primary opacity-0 group-has-[:checked]:opacity-100 transition-opacity"></div>
+</label>
+<label class="relative flex flex-col items-center justify-center p-stack-md rounded-xl border border-surface-variant bg-surface-container hover:bg-surface-bright transition-colors cursor-pointer group">
+<input class="absolute opacity-0" name="property_type" type="radio" value="house"/>
+<span class="material-symbols-outlined text-primary mb-2 text-3xl" data-icon="home">home</span>
+<span class="font-button-text text-button-text">Guri Caadi ah</span>
+<div class="absolute inset-0 rounded-xl border-2 border-primary opacity-0 group-has-[:checked]:opacity-100 transition-opacity"></div>
+</label>
+<label class="relative flex flex-col items-center justify-center p-stack-md rounded-xl border border-surface-variant bg-surface-container hover:bg-surface-bright transition-colors cursor-pointer group">
+<input class="absolute opacity-0" name="property_type" type="radio" value="office"/>
+<span class="material-symbols-outlined text-primary mb-2 text-3xl" data-icon="corporate_fare">corporate_fare</span>
+<span class="font-button-text text-button-text">Xafiis</span>
+<div class="absolute inset-0 rounded-xl border-2 border-primary opacity-0 group-has-[:checked]:opacity-100 transition-opacity"></div>
+</label>
+</div>
+</div>
+<!-- Room Count (Tactile Input) -->
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase" for="room-count">Tirada Qolalka</label>
+<div class="flex items-center gap-gutter bg-surface-container p-2 rounded-xl border border-surface-variant input-focus-effect">
+<button class="w-12 h-12 flex items-center justify-center rounded-lg bg-surface-variant hover:bg-surface-bright active:scale-90 transition-all" onclick="decrement('room-count')" type="button">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+</button>
+<input class="flex-grow bg-transparent border-none text-center font-headline-md text-headline-md focus:ring-0 text-primary" id="room-count" min="1" type="number" value="1"/>
+<button class="w-12 h-12 flex items-center justify-center rounded-lg bg-surface-variant hover:bg-surface-bright active:scale-90 transition-all" onclick="increment('room-count')" type="button">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Description (High Contrast Input) -->
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase" for="description">Faahfaahinta</label>
+<textarea class="w-full bg-surface-container-low border border-surface-variant rounded-xl p-stack-md font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary placeholder:text-outline-variant outline-none transition-all" id="description" placeholder="Qoraalkan ku sharax guriga, goobta uu ku yaal, iyo agabka u dhow..." rows="5"></textarea>
+</div>
+</form>
+</div>
+</main>
+<!-- Bottom Action Bar (Transactional Logic) -->
+<footer class="fixed bottom-0 w-full bg-surface border-t border-surface-variant p-container-margin z-50 md:max-w-2xl md:left-1/2 md:-translate-x-1/2 md:rounded-t-3xl md:shadow-2xl">
+<div class="flex gap-gutter">
+<button class="flex-1 py-4 px-6 rounded-xl border border-outline text-on-surface font-button-text text-button-text active:scale-95 transition-transform">
+                Ka noqo
+            </button>
+<button class="flex-[2] py-4 px-6 rounded-xl bg-primary-container text-on-primary-container font-button-text text-button-text shadow-lg active:shadow-inner active:scale-98 transition-all flex items-center justify-center gap-2">
+<span>Xigta</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</footer>
+<!-- Ambient Visual Polish: Dark Subtle Glow -->
+<div class="fixed top-0 right-0 w-96 h-96 bg-primary/5 blur-[120px] rounded-full -z-10 pointer-events-none"></div>
+<div class="fixed bottom-0 left-0 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full -z-10 pointer-events-none"></div>
+<script>
+        function increment(id) {
+            const input = document.getElementById(id);
+            input.value = parseInt(input.value) + 1;
+        }
+
+        function decrement(id) {
+            const input = document.getElementById(id);
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        // Add visual feedback for radio button selection
+        const radioLabels = document.querySelectorAll('label.relative.group');
+        radioLabels.forEach(label => {
+            label.addEventListener('click', () => {
+                radioLabels.forEach(l => l.classList.remove('bg-surface-bright'));
+                label.classList.add('bg-surface-bright');
+            });
+        });
+
+        // Submit form placeholder logic
+        const nextBtn = document.querySelector('button.bg-primary-container');
+        nextBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            // In a real app, this would navigate to Step 2
+            console.log("Moving to Step 2: Location Information");
+            
+            // Visual feedback
+            nextBtn.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span>';
+            setTimeout(() => {
+                nextBtn.innerHTML = 'Next Step';
+            }, 1000);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree - Faahfaahinta Guriga</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary-container": "#002d45",
+                "on-secondary-fixed-variant": "#5c4300",
+                "secondary-fixed-dim": "#fbbc00",
+                "tertiary": "#8dcdff",
+                "surface-bright": "#393939",
+                "inverse-primary": "#9a4600",
+                "surface-variant": "#353534",
+                "error-container": "#93000a",
+                "surface-container-low": "#1c1b1b",
+                "surface-container-lowest": "#0e0e0e",
+                "primary-container": "#df7328",
+                "on-secondary-container": "#6d5000",
+                "on-tertiary": "#00344f",
+                "surface": "#131313",
+                "outline-variant": "#564338",
+                "surface-container-high": "#2a2a2a",
+                "inverse-on-surface": "#313030",
+                "error": "#ffb4ab",
+                "primary": "#ffb68d",
+                "on-primary-container": "#481d00",
+                "tertiary-container": "#2299da",
+                "surface-tint": "#ffb68d",
+                "on-secondary": "#402d00",
+                "primary-fixed-dim": "#ffb68d",
+                "secondary": "#ffe2ab",
+                "on-surface-variant": "#ddc1b3",
+                "secondary-fixed": "#ffdfa0",
+                "outline": "#a58c7f",
+                "on-surface": "#e5e2e1",
+                "background": "#131313",
+                "surface-container-highest": "#353534",
+                "primary-fixed": "#ffdbc9",
+                "on-secondary-fixed": "#261a00",
+                "on-tertiary-fixed": "#001e30",
+                "tertiary-fixed-dim": "#8dcdff",
+                "on-error": "#690005",
+                "on-tertiary-fixed-variant": "#004b70",
+                "secondary-container": "#ffbf00",
+                "on-primary-fixed-variant": "#763400",
+                "inverse-surface": "#e5e2e1",
+                "surface-dim": "#131313",
+                "surface-container": "#201f1f",
+                "on-primary": "#532200",
+                "on-primary-fixed": "#321200",
+                "on-error-container": "#ffdad6",
+                "tertiary-fixed": "#cae6ff",
+                "on-background": "#e5e2e1"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "stack-sm": "12px",
+                "gutter": "16px",
+                "container-margin": "20px",
+                "stack-lg": "48px",
+                "stack-md": "24px",
+                "base": "8px"
+            },
+            "fontFamily": {
+                "button-text": ["Plus Jakarta Sans"],
+                "body-md": ["\"Source Serif 4\""],
+                "label-caps": ["Plus Jakarta Sans"],
+                "display-lg-mobile": ["Plus Jakarta Sans"],
+                "headline-md": ["Plus Jakarta Sans"],
+                "display-lg": ["Plus Jakarta Sans"],
+                "body-lg": ["\"Source Serif 4\""]
+            },
+            "fontSize": {
+                "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .carousel-snap {
+            scroll-snap-type: x mandatory;
+        }
+        .carousel-item {
+            scroll-snap-align: start;
+        }
+        .glass-effect {
+            background: rgba(30, 30, 30, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md pb-32">
+<!-- Top Navigation (Shell Implementation) -->
+<header class="sticky top-0 w-full z-50 bg-background flex justify-between items-center px-container-margin py-base">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-highest transition-all" onclick="history.back()">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<div class="flex gap-4">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined text-on-surface">share</span>
+</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined text-on-surface">favorite</span>
+</button>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto">
+<!-- Photo Carousel Section -->
+<section class="relative w-full overflow-hidden">
+<div class="flex overflow-x-auto carousel-snap hide-scrollbar w-full aspect-[4/3] md:aspect-[21/9]" id="carousel">
+<div class="carousel-item flex-shrink-0 w-full h-full relative">
+<img class="w-full h-full object-cover" data-alt="A luxurious modern villa in Hargeisa at sunset, featuring large glass windows, clean architectural lines, and warm terracotta accents. The lighting is dramatic and warm, emphasizing the high-end materials and sophisticated design in a dark mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP55iyIg7r_uS-gXLZTOT9ZNjwtAPbx6Ii6KABrYs90AaTerfvKn4_dGdoTVmb7deeCfedkMpN5pRGen02rtACgPFKetSb86vbK5P-NUitj8cN3cbAhMqBBOKjxVArJCRFyUYDzHnfTkVuGpWwS2Rwj6Myk5NWQR7xuiT9OujoWqweT6zTPIaLvNle-Q5FM2O2Ipa3-4Zx5nQZmefZRVJEe059F4lEd1KgYlwj1xfa5a1Uq5NMsUrIAQSMZWgWBUgpcFgLgZe04SE"/>
+</div>
+<div class="carousel-item flex-shrink-0 w-full h-full relative">
+<img class="w-full h-full object-cover" data-alt="The spacious interior living room of a Somali mansion, showcasing premium furniture, traditional Hargeisa-inspired decor elements, and high-quality marble flooring. Soft ambient lighting creates a physical-feeling depth and premium atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJGBhgrNGdJKumoBexIOWXG79xpUV_QiBD_qS_cm4UzCv_BCwUqitPgydTOE8Y6xJmv7gH8Hm5FyWYEIxPDeJ5Yn5bc7jxYiD39lTFm2C5Lt50g24mX29ZvUAot-phZCZPvMIiU9ODSzegYp10bZCWDhnVxQBwXi-vZRqdbcTVt7lfU6nB9c3Ax4NBF9-eIHTaiqwAc-J2-s65kxNfV66WIAh8-xMWs8JY78siXkIg9vaihyhQnCO3i_vV9QR_1T01pg_1awmkErY"/>
+</div>
+<div class="carousel-item flex-shrink-0 w-full h-full relative">
+<img class="w-full h-full object-cover" data-alt="A modern kitchen with dark matte cabinetry and high-contrast stone countertops. The visual style is minimalist and sophisticated, following a professional dark-mode-first aesthetic with generous spacing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOig-YgQDZ03V-A9HSbqIV6IYHvL_PZMiUh0CZmq9yv_t2lK7ISsy5604U_A1DI_skVC9MnnwrOsZHJu4RqoTmvO42yI9ZyLNdwRIMbnHWtBSQD701waa-d-GklMOfKPBERO9RHrw_VD9uebA70Y1S5Gy1mA8aj0jLW6Q9mvyljGzoSINYCvC0q2og5O3NA4NclaVERnBeO77FxZmI8I3RTI9vl2NHpveDAKuCto6Jqesg0jOUvDhlpuC4gZNkkXApjEAAPMx-8bI"/>
+</div>
+</div>
+<!-- Carousel Counter -->
+<div class="absolute bottom-4 right-4 glass-effect px-3 py-1 rounded-full text-label-caps font-label-caps text-on-surface border border-outline-variant/30">
+<span id="current-slide">1</span> / 3
+            </div>
+<!-- Verified Badge Over Photo -->
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1.5 rounded-lg flex items-center gap-1.5 shadow-lg">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider">La Hubiyay</span>
+</div>
+</section>
+<!-- Content Section -->
+<div class="px-container-margin py-stack-md space-y-stack-md">
+<!-- Header Info -->
+<div class="space-y-base">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-1">Degmada Ibraahim Koodbuur</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface font-bold">Guri Villa ah oo Casri ah</h1>
+</div>
+<div class="text-right">
+<p class="font-headline-md text-headline-md text-primary">$1,200</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Bishii</p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p class="font-body-md text-body-md">Hargeisa, Somaliland</p>
+</div>
+</div>
+<!-- Amenities Bento Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/20 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary mb-2 text-[28px]">bed</span>
+<p class="font-headline-md text-headline-md">4</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Qolood</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/20 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary mb-2 text-[28px]">bathtub</span>
+<p class="font-headline-md text-headline-md">3</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Musqulood</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/20 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary mb-2 text-[28px]">square_foot</span>
+<p class="font-headline-md text-headline-md">240</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">m² Baaxada</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/20 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary mb-2 text-[28px]">garage</span>
+<p class="font-headline-md text-headline-md">2</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Baabuur</p>
+</div>
+</div>
+<!-- Description -->
+<div class="space-y-stack-sm pt-4">
+<h2 class="font-headline-md text-headline-md text-on-surface border-b border-outline-variant/20 pb-2">Faahfaahinta Guriga</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed space-y-4">
+<p>Gurigan casriga ah wuxuu ku yaallaa mid ka mid ah xaafadaha ugu amniga iyo deganaanshaha badan ee magaalada Hargeisa. Waxaa loogu talagalay qoys raadinaya raaxo, tayo, iyo qurux dhismaheeduna yahay mid tayo sare leh.</p>
+<p>Wuxuu leeyahay deyr ballaadhan, beero yaryar oo qurux badan, iyo meel loogu talagalay baabuurta. Gudaha guriga waxaa laga dhisay qalab tayo leh, iyadoo qol kasta leeyahay daaqado waasac ah oo iftiin ku filan siinaya.</p>
+</div>
+</div>
+<!-- Features List -->
+<div class="space-y-stack-sm pt-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Adeegyada Dheeraadka ah</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-y-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Koronto 24 saac ah</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Biyo gelis joogto ah</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Internet xawaare sare leh</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-body-md">Amni (CCTV Cameras)</span>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="pt-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Goobta uu ku yaallo</h2>
+<div class="w-full h-48 rounded-xl overflow-hidden border border-outline-variant/30">
+<div class="w-full h-full bg-cover bg-center" data-alt="A stylized map of Hargeisa neighborhoods with minimal markings, emphasizing the safe and upscale district of Ibraahim Koodbuur. The map design follows the dark-mode aesthetic with primary terracotta accents for markers." data-location="Hargeisa" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuClTaZdp0RjK4zeCcfDFHAqOyxkE4eL08KWD-XnSLKNr3WZSjiSi-MYSe0VB-kuhgBAbzNlFt5UQafM0U8qegdOECwNbds_lYCHFMjABOZWZtbgRVbfn3SYraFyTw8hZAlMBvZXKNHjp5vR_vRGr2HleVRUzPj1YfEwqAyo7NeL32GYzSkMMOTn_QNKq1SQa56E5b3FkezEQGHYEUFLpPURDWxPFlK8V3YAJ0vmrX4jvor6CW6rbEkPmdhy0TKbtFPODHq7u6ZQZEg')"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Bar -->
+<div class="fixed bottom-0 left-0 w-full z-50 bg-surface-container p-4 border-t border-outline-variant shadow-[0_-4px_20px_rgba(0,0,0,0.5)]">
+<div class="max-w-screen-xl mx-auto flex gap-4">
+<button class="flex-1 bg-surface-container-high text-on-surface border border-outline-variant py-4 rounded-xl flex items-center justify-center gap-2 font-button-text text-button-text hover:bg-surface-container-highest active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined">forum</span>
+                Fariin u dir
+            </button>
+<button class="flex-1 bg-primary text-on-primary py-4 rounded-xl flex items-center justify-center gap-2 font-button-text text-button-text hover:brightness-110 active:scale-[0.98] transition-all shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+                Wac
+            </button>
+</div>
+</div>
+<!-- Micro-interaction Script -->
+<script>
+        const carousel = document.getElementById('carousel');
+        const counter = document.getElementById('current-slide');
+        
+        carousel.addEventListener('scroll', () => {
+            const index = Math.round(carousel.scrollLeft / carousel.offsetWidth) + 1;
+            counter.innerText = index;
+        });
+
+        // Add subtle animation for scroll fade-in
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, h2, .grid').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-4');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

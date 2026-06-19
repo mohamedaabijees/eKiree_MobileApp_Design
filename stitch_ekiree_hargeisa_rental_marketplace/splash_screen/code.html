@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree | Soo Dhawaaw</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Use the provided Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#ddc1b3",
+                    "on-surface": "#e5e2e1",
+                    "primary-fixed-dim": "#ffb68d",
+                    "secondary-fixed-dim": "#fbbc00",
+                    "outline-variant": "#564338",
+                    "on-primary": "#532200",
+                    "background": "#121212",
+                    "on-tertiary": "#00344f",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "on-secondary-fixed": "#261a00",
+                    "on-tertiary-fixed": "#001e30",
+                    "tertiary-container": "#2299da",
+                    "surface-container-high": "#2a2a2a",
+                    "inverse-primary": "#9a4600",
+                    "surface-container-highest": "#353534",
+                    "surface-container": "#201f1f",
+                    "surface-bright": "#393939",
+                    "surface-container-low": "#1c1b1b",
+                    "on-primary-container": "#481d00",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed-variant": "#763400",
+                    "on-tertiary-container": "#002d45",
+                    "error": "#ffb4ab",
+                    "surface-dim": "#131313",
+                    "surface": "#131313",
+                    "error-container": "#93000a",
+                    "outline": "#a58c7f",
+                    "tertiary-fixed-dim": "#8dcdff",
+                    "tertiary": "#8dcdff",
+                    "on-secondary": "#402d00",
+                    "inverse-on-surface": "#313030",
+                    "primary-container": "#df7328",
+                    "surface-variant": "#353534",
+                    "primary": "#ffb68d",
+                    "primary-fixed": "#ffdbc9",
+                    "secondary": "#ffe2ab",
+                    "surface-tint": "#ffb68d",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-secondary-container": "#6d5000",
+                    "tertiary-fixed": "#cae6ff",
+                    "on-tertiary-fixed-variant": "#004b70",
+                    "secondary-container": "#ffbf00",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-error": "#690005",
+                    "on-primary-fixed": "#321200",
+                    "inverse-surface": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "24px",
+                    "gutter": "16px",
+                    "base": "8px",
+                    "stack-sm": "12px",
+                    "container-margin": "20px",
+                    "stack-lg": "48px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "label-caps": ["Plus Jakarta Sans"],
+                    "button-text": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-md": ["\"Source Serif 4\""],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["\"Source Serif 4\""]
+            },
+            "fontSize": {
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24
+    }
+/* Atmospheric grain effect for tactile feel */
+.grain-texture::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.03;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD-BKyBrpV4gpZZAxyXytqGev5SZ-eSjUQg6j5z-wQQ_OnZsMqqyD7Ur0M6KMcGDDVUUWO_tanFijzyI0Ds0fRNu9fnrxZbKV1jPEYRgyxLjXb4c5S5HY2h7RB0Ma8R9Q6vCOtgSUGvAgEf5XzLGLKmEw45OS1KX-IrxKCqCCm5Q94CTay5_yuiBUT61ylVfmgZypWzD6tO0_IRFVHUHzgJ7XsSl7WF6_gvKw0dbVnsXflbnuloSBB7GixbEiboxwjZqqJD12mn854);
+    filter: contrast(120%) brightness(100%);
+    z-index: 50
+    }
+/* Physical button depression effect */
+.btn-press:active {
+    box-shadow: inset 2px 2px 10px rgba(0, 0, 0, 0.5);
+    transform: scale(0.98)
+    }
+/* Custom Entrance Animation */
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+        filter: blur(5px);
+        } to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+        }
+    }
+.animate-reveal {
+    animation: reveal 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards
+    }
+@keyframes subtle-scale {
+    0% {
+        transform: scale(0.95);
+        opacity: 0;
+        } 100% {
+        transform: scale(1);
+        opacity: 1;
+        }
+    }
+.logo-entrance {
+    animation: subtle-scale 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards
+    }
+/* Hide Scrollbar */
+::-webkit-scrollbar {
+    display: none
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center justify-center grain-texture overflow-hidden selection:bg-primary selection:text-on-primary">
+<!-- Splash Content Canvas -->
+<main class="relative w-full h-full max-w-md flex flex-col items-center justify-between py-stack-lg px-container-margin z-10">
+<!-- Top Spacer for Balance -->
+<div class="h-12 w-full"></div>
+<!-- Center Brand Identity -->
+<div class="flex flex-col items-center text-center space-y-stack-md">
+<!-- Geometric House/Key Symbol -->
+<div class="logo-entrance relative group">
+<div class="absolute -inset-8 bg-primary/10 rounded-full blur-3xl opacity-50 group-hover:opacity-80 transition-opacity"></div>
+<div class="relative w-32 h-32 flex items-center justify-center border-2 border-outline-variant rounded-xl bg-surface-container-low shadow-2xl">
+<span class="material-symbols-outlined text-[64px] text-primary" style="font-variation-settings: 'wght' 200;">
+                        home_work
+                    </span>
+<!-- Key detail overlay -->
+<div class="absolute -bottom-2 -right-2 w-10 h-10 bg-primary rounded-lg flex items-center justify-center shadow-lg transform rotate-12">
+<span class="material-symbols-outlined text-on-primary text-[20px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">
+                            vpn_key
+                        </span>
+</div>
+</div>
+</div>
+<!-- Brand Name Typography -->
+<div class="animate-reveal" style="animation-delay: 0.4s; opacity: 0;">
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary tracking-tight">
+                    eKiree
+                </h1>
+</div>
+</div>
+<!-- Bottom Action / Progress -->
+<div class="w-full flex flex-col items-center animate-reveal space-y-stack-md" style="animation-delay: 0.8s; opacity: 0;">
+<!-- Loading Indicator (Subtle) -->
+<div class="w-16 h-[2px] bg-outline-variant relative overflow-hidden rounded-full mb-stack-sm">
+<div class="absolute inset-0 bg-primary w-1/3 animate-[loading_1.5s_infinite_linear]" style="animation: shimmer 2s infinite ease-in-out"></div>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+                Loading...
+            </p>
+</div>
+</main>
+<!-- Background Atmospheric Shader -->
+<div class="absolute inset-0 pointer-events-none z-0">
+<!-- Using a subtle radial glow to define depth -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px]"></div>
+</div>
+<!-- Micro-interaction Script -->
+<script>
+        // Simulating a fast-loading feel by transitioning to a "Ready" state
+        document.addEventListener('DOMContentLoaded', () => {
+            const loadingText = document.querySelector('p');
+            const indicator = document.querySelector('.w-16');
+            
+            setTimeout(() => {
+                loadingText.textContent = "Kusoo dhawaaw";
+                loadingText.classList.replace('text-on-surface-variant', 'text-primary');
+                indicator.classList.replace('bg-outline-variant', 'bg-primary/20');
+            }, 1800);
+
+            // Optional: Subtle parallax on logo
+            document.addEventListener('mousemove', (e) => {
+                const logo = document.querySelector('.logo-entrance');
+                const x = (window.innerWidth / 2 - e.pageX) / 40;
+                const y = (window.innerHeight / 2 - e.pageY) / 40;
+                logo.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        });
+    </script>
+<style>
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(300%); }
+        }
+    </style>
+</body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree - Kudar Guri (Tallaabada 2)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-district {
+            border-color: #ffb68d; /* primary */
+            background-color: rgba(223, 115, 40, 0.1); /* primary-container with opacity */
+        }
+        .step-transition {
+            transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#cae6ff",
+                      "surface-variant": "#353534",
+                      "outline-variant": "#564338",
+                      "on-primary": "#532200",
+                      "on-background": "#e5e2e1",
+                      "surface-container-high": "#2a2a2a",
+                      "on-secondary": "#402d00",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-surface": "#e5e2e1",
+                      "on-secondary-container": "#6d5000",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-low": "#1c1b1b",
+                      "inverse-surface": "#e5e2e1",
+                      "on-tertiary": "#00344f",
+                      "inverse-primary": "#9a4600",
+                      "on-error": "#690005",
+                      "surface-container-highest": "#353534",
+                      "secondary-fixed-dim": "#fbbc00",
+                      "outline": "#a58c7f",
+                      "secondary": "#ffe2ab",
+                      "primary-fixed-dim": "#ffb68d",
+                      "on-tertiary-fixed": "#001e30",
+                      "surface-dim": "#131313",
+                      "secondary-fixed": "#ffdfa0",
+                      "tertiary": "#8dcdff",
+                      "background": "#131313",
+                      "on-error-container": "#ffdad6",
+                      "error": "#ffb4ab",
+                      "on-surface-variant": "#ddc1b3",
+                      "on-primary-container": "#481d00",
+                      "surface-tint": "#ffb68d",
+                      "primary-fixed": "#ffdbc9",
+                      "tertiary-container": "#2299da",
+                      "surface-container": "#201f1f",
+                      "on-primary-fixed-variant": "#763400",
+                      "tertiary-fixed-dim": "#8dcdff",
+                      "surface-bright": "#393939",
+                      "on-secondary-fixed": "#261a00",
+                      "on-secondary-fixed-variant": "#5c4300",
+                      "surface": "#131313",
+                      "secondary-container": "#ffbf00",
+                      "primary-container": "#df7328",
+                      "on-tertiary-container": "#002d45",
+                      "error-container": "#93000a",
+                      "primary": "#ffb68d",
+                      "on-tertiary-fixed-variant": "#004b70",
+                      "on-primary-fixed": "#321200"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-margin": "20px",
+                      "base": "8px",
+                      "stack-sm": "12px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "button-text": ["Plus Jakarta Sans"],
+                      "body-lg": ["\"Source Serif 4\""],
+                      "display-lg-mobile": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-md": ["\"Source Serif 4\""],
+                      "label-caps": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md">
+<!-- Top Navigation Bar (Simplified for Transactional Flow) -->
+<header class="fixed top-0 w-full z-50 bg-background border-b border-surface-variant shadow-sm flex justify-between items-center px-container-margin h-16">
+<button class="text-on-surface-variant active:scale-95 transition-transform" onclick="history.back()">
+<span class="material-symbols-outlined">close</span>
+</button>
+<span class="font-headline-md text-headline-md font-bold text-primary">eKiree</span>
+<div class="w-6"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-32 px-container-margin max-w-2xl mx-auto w-full">
+<!-- Progress Bar Section -->
+<div class="mb-stack-lg">
+<div class="flex justify-between items-center mb-base">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Tallaabada 2 ee 5</span>
+<span class="font-label-caps text-label-caps text-primary">40% Dhameystiran</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary step-transition" style="width: 40%"></div>
+</div>
+</div>
+<!-- Title and Description -->
+<header class="mb-stack-md">
+<h1 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Goobta uu ku yaallo</h1>
+<p class="text-on-surface-variant font-body-md text-body-md">Xulo degmada uu gurigu ku yaallo magaalada Hargeisa si ay macaamiishu u helaan si fudud.</p>
+</header>
+<!-- District Picker (Bento-style list) -->
+<section class="grid grid-cols-1 gap-gutter">
+<!-- District Item -->
+<button class="district-card group flex items-center justify-between p-stack-md bg-surface-container rounded-xl border border-transparent hover:border-outline-variant transition-all active:scale-[0.98]" onclick="selectDistrict(this)">
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="text-left">
+<h3 class="font-headline-md text-[18px] text-on-surface">Ibrahim Koodbuur</h3>
+<span class="font-label-caps text-[10px] text-on-surface-variant">DEGMADA KOOWAAD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-surface-variant group-[.active-district]:text-primary">check_circle</span>
+</button>
+<!-- District Item -->
+<button class="district-card group flex items-center justify-between p-stack-md bg-surface-container rounded-xl border border-transparent hover:border-outline-variant transition-all active:scale-[0.98]" onclick="selectDistrict(this)">
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="text-left">
+<h3 class="font-headline-md text-[18px] text-on-surface">Mohamed Mooge</h3>
+<span class="font-label-caps text-[10px] text-on-surface-variant">DEGMADA LABAAD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-surface-variant group-[.active-district]:text-primary">check_circle</span>
+</button>
+<!-- District Item -->
+<button class="district-card group flex items-center justify-between p-stack-md bg-surface-container rounded-xl border border-transparent hover:border-outline-variant transition-all active:scale-[0.98]" onclick="selectDistrict(this)">
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="text-left">
+<h3 class="font-headline-md text-[18px] text-on-surface">Jigjiga Yar</h3>
+<span class="font-label-caps text-[10px] text-on-surface-variant">DEGMADA SADDEXAAD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-surface-variant group-[.active-district]:text-primary">check_circle</span>
+</button>
+<!-- District Item -->
+<button class="district-card group flex items-center justify-between p-stack-md bg-surface-container rounded-xl border border-transparent hover:border-outline-variant transition-all active:scale-[0.98]" onclick="selectDistrict(this)">
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="text-left">
+<h3 class="font-headline-md text-[18px] text-on-surface">Axmed Dhagax</h3>
+<span class="font-label-caps text-[10px] text-on-surface-variant">DEGMADA AFRAAD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-surface-variant group-[.active-district]:text-primary">check_circle</span>
+</button>
+<!-- District Item -->
+<button class="district-card group flex items-center justify-between p-stack-md bg-surface-container rounded-xl border border-transparent hover:border-outline-variant transition-all active:scale-[0.98]" onclick="selectDistrict(this)">
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="text-left">
+<h3 class="font-headline-md text-[18px] text-on-surface">26 May</h3>
+<span class="font-label-caps text-[10px] text-on-surface-variant">DEGMADA SHANAAD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-surface-variant group-[.active-district]:text-primary">check_circle</span>
+</button>
+<!-- District Item -->
+<button class="district-card group flex items-center justify-between p-stack-md bg-surface-container rounded-xl border border-transparent hover:border-outline-variant transition-all active:scale-[0.98]" onclick="selectDistrict(this)">
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="text-left">
+<h3 class="font-headline-md text-[18px] text-on-surface">Gaandhi</h3>
+<span class="font-label-caps text-[10px] text-on-surface-variant">DEGMADA LAXAAD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-surface-variant group-[.active-district]:text-primary">check_circle</span>
+</button>
+</section>
+<!-- Informational Prompt -->
+<div class="mt-stack-lg p-stack-md bg-surface-container-low rounded-xl border border-outline-variant/30 flex gap-stack-md items-start">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="text-body-md font-body-md text-on-surface-variant italic">
+                Haddii degmadaadu ka maqan tahay, fadlan hubi magaca rasmiga ah ee degmada ama la xidhiidh caawimada.
+            </p>
+</div>
+</main>
+<!-- Bottom Action Bar (Sticky) -->
+<footer class="fixed bottom-0 w-full z-50 bg-surface shadow-[0_-4px_10px_rgba(210,105,30,0.1)] h-24 px-container-margin flex items-center justify-between">
+<button class="font-button-text text-button-text text-on-surface-variant hover:opacity-80 transition-opacity">Dib u noqo</button>
+<button class="bg-primary text-on-primary font-button-text text-button-text px-stack-lg py-4 rounded-xl shadow-lg hover:bg-primary-container active:scale-95 transition-all">
+            Xiga
+        </button>
+</footer>
+<!-- Interactive Logic -->
+<script>
+        function selectDistrict(element) {
+            // Remove active class from all
+            document.querySelectorAll('.district-card').forEach(card => {
+                card.classList.remove('active-district');
+                // Optional: reset icons if you want to swap icons on active
+                const icon = card.querySelector('.material-symbols-outlined:last-child');
+                icon.style.fontVariationSettings = "'FILL' 0";
+            });
+            
+            // Add to current
+            element.classList.add('active-district');
+            const activeIcon = element.querySelector('.material-symbols-outlined:last-child');
+            activeIcon.style.fontVariationSettings = "'FILL' 1";
+
+            // Visual feedback - update progress to imply selection is saved
+            const bar = document.querySelector('.step-transition');
+            bar.style.width = '45%';
+        }
+    </script>
+</body></html>

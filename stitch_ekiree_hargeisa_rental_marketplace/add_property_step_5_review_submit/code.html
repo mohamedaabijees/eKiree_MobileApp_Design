@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree - Hubi oo Gudbi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        
+        .glass-card {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .step-gradient {
+            background: linear-gradient(90deg, #D2691E 0%, #ffb68d 100%);
+        }
+
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(255,182,141,0.1), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#cae6ff",
+                        "surface-variant": "#353534",
+                        "outline-variant": "#564338",
+                        "on-primary": "#532200",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary": "#402d00",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-surface": "#e5e2e1",
+                        "on-secondary-container": "#6d5000",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-surface": "#e5e2e1",
+                        "on-tertiary": "#00344f",
+                        "inverse-primary": "#9a4600",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#353534",
+                        "secondary-fixed-dim": "#fbbc00",
+                        "outline": "#a58c7f",
+                        "secondary": "#ffe2ab",
+                        "primary-fixed-dim": "#ffb68d",
+                        "on-tertiary-fixed": "#001e30",
+                        "surface-dim": "#131313",
+                        "secondary-fixed": "#ffdfa0",
+                        "tertiary": "#8dcdff",
+                        "background": "#131313",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#ddc1b3",
+                        "on-primary-container": "#481d00",
+                        "surface-tint": "#ffb68d",
+                        "primary-fixed": "#ffdbc9",
+                        "tertiary-container": "#2299da",
+                        "surface-container": "#201f1f",
+                        "on-primary-fixed-variant": "#763400",
+                        "tertiary-fixed-dim": "#8dcdff",
+                        "surface-bright": "#393939",
+                        "on-secondary-fixed": "#261a00",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "surface": "#131313",
+                        "secondary-container": "#ffbf00",
+                        "primary-container": "#df7328",
+                        "on-tertiary-container": "#002d45",
+                        "error-container": "#93000a",
+                        "primary": "#ffb68d",
+                        "on-tertiary-fixed-variant": "#004b70",
+                        "on-primary-fixed": "#321200"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-margin": "20px",
+                        "base": "8px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "button-text": ["Plus Jakarta Sans"],
+                        "body-lg": ["\"Source Serif 4\""],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["\"Source Serif 4\""],
+                        "label-caps": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32">
+<!-- Top App Bar (From Shared Components) -->
+<header class="fixed top-0 w-full z-50 bg-background border-b border-surface-variant shadow-sm flex justify-between items-center px-container-margin h-16 max-w-full">
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">eKiree</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="pt-24 px-container-margin max-w-2xl mx-auto">
+<!-- Progress Indicator -->
+<div class="mb-stack-md">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Tallaabada 5 ee 5</span>
+<span class="font-label-caps text-label-caps text-primary">100% Dhammaystiran</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full step-gradient w-full transition-all duration-700 ease-out"></div>
+</div>
+</div>
+<!-- Page Header -->
+<section class="mb-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Hubi oo Gudbi</h2>
+<p class="font-body-md text-on-surface-variant">Fadlan dib u eeg macluumaadka hoose ka hor inta aanad si rasmi ah u gudbin gurigaaga.</p>
+</section>
+<!-- Summary Section: Bento Style Cards -->
+<div class="space-y-gutter">
+<!-- Main Property Highlight -->
+<div class="glass-card rounded-xl overflow-hidden shadow-lg border-primary-container/20">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="A high-end luxury villa in Hargeisa, Somaliland, featuring modern white architectural lines, large glass windows, and a manicured tropical garden. The lighting is warm sunset golden hour, casting long shadows. The overall aesthetic is premium, stable, and architectural, utilizing a rich dark mode color palette with terracotta accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY8kxIRYdesUEjOsrUTT62NfwV2dmWIvjr_dElSebY5H09lms_F0l9pjDFFzWOvNXroY_JQHVk-JynbPIXGD08KV30PsQQx9AjgFsBw3qRe8Kc1oU2bQDA820PdCkXH4E3snz7vJ6aJfHZzDV8odgdi_-uFCrEoqohc335WjsBzWiik5-m1arEiPaOSHhRpxD_eQf3LYgtJjz_Ka08H8bpCfx50SHGHGPv62vl0CCOlduQ4tGT5HVB9SN7zMokf5eVvc177OB731s"/>
+<div class="absolute bottom-4 right-4 bg-background/90 backdrop-blur-md px-4 py-2 rounded-lg border border-outline-variant">
+<span class="font-headline-md text-headline-md text-primary">$1,200</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant ml-1">/Bishii</span>
+</div>
+</div>
+<div class="p-stack-md">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="font-label-caps text-label-caps text-secondary tracking-widest block mb-1">DEGMADA IBRAAHIM KOODBUUR</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Villa Qurux Badan</h3>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+<div class="grid grid-cols-3 gap-4 py-4 border-y border-surface-variant">
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="bed">bed</span>
+<span class="font-label-caps text-label-caps">4 Qol</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="bathtub">bathtub</span>
+<span class="font-label-caps text-label-caps">3 Musqul</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="square_foot">square_foot</span>
+<span class="font-label-caps text-label-caps">250 m²</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Grid Information -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Location Info -->
+<div class="glass-card p-stack-sm rounded-xl flex items-start space-x-4">
+<div class="bg-surface-container-high p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block">Goobta</span>
+<span class="font-body-md text-on-surface">Hargeisa, Somaliland</span>
+</div>
+</div>
+<!-- Category Info -->
+<div class="glass-card p-stack-sm rounded-xl flex items-start space-x-4">
+<div class="bg-surface-container-high p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="home_work">home_work</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block">Nooca Guriga</span>
+<span class="font-body-md text-on-surface">Villa (Guri Keligii Taagan)</span>
+</div>
+</div>
+</div>
+<!-- Features Chips -->
+<div class="glass-card p-stack-md rounded-xl">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant">ADEEGYADA GURIGA</h4>
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-caps text-[10px] flex items-center">
+<span class="material-symbols-outlined text-xs mr-1" data-icon="bolt">bolt</span> Koronto 24/7
+                    </span>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-caps text-[10px] flex items-center">
+<span class="material-symbols-outlined text-xs mr-1" data-icon="water_drop">water_drop</span> Biyo Joogto Ah
+                    </span>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-caps text-[10px] flex items-center">
+<span class="material-symbols-outlined text-xs mr-1" data-icon="security">security</span> Ilaalo Sugan
+                    </span>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-label-caps text-[10px] flex items-center">
+<span class="material-symbols-outlined text-xs mr-1" data-icon="wifi">wifi</span> Internet Fiber
+                    </span>
+</div>
+</div>
+<!-- Disclaimer -->
+<div class="bg-secondary-container/10 border border-secondary-container/20 p-stack-sm rounded-xl flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="info">info</span>
+<p class="font-label-caps text-label-caps text-on-surface-variant leading-relaxed">
+                    Markaad gujiso "Gudbi", waxaad ogolaanaysaa shuruudaha iyo adeegga eKiree. Gurigaagu wuxuu mari doonaa hubin ka hor intaanan la soo deyn.
+                </p>
+</div>
+</div>
+</main>
+<!-- Bottom Actions (Floating Anchor) -->
+<div class="fixed bottom-0 left-0 w-full p-container-margin z-50 bg-gradient-to-t from-background via-background/95 to-transparent">
+<div class="max-w-2xl mx-auto flex gap-gutter">
+<button class="flex-[1] h-14 bg-surface-container-high border border-outline-variant text-on-surface rounded-xl font-button-text text-button-text flex items-center justify-center active:scale-[0.98] transition-transform">
+                Dib u laabo
+            </button>
+<button class="flex-[2] h-14 bg-primary text-on-primary rounded-xl font-button-text text-button-text flex items-center justify-center gap-2 shadow-[0_4px_20px_rgba(210,105,30,0.3)] active:inner-shadow-sm active:scale-[0.98] transition-all relative overflow-hidden group" id="submit-btn">
+<span class="shimmer absolute inset-0 opacity-20 pointer-events-none"></span>
+<span>Gudbi Guriga</span>
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+<!-- Success Feedback Overlay (Hidden by default) -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-container-margin bg-background/90 backdrop-blur-xl opacity-0 pointer-events-none transition-opacity duration-500" id="success-overlay">
+<div class="text-center space-y-stack-md transform scale-90 transition-transform duration-500" id="success-content">
+<div class="w-24 h-24 bg-primary-container rounded-full flex items-center justify-center mx-auto shadow-2xl">
+<span class="material-symbols-outlined text-5xl text-on-primary-container" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<h3 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-2">Guul!</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xs mx-auto">
+                    Gurigaagu si guul leh ayaa loo gudbiyay. Waxaa lagala soo xidhiidhi doonaa dhawaan.
+                </p>
+</div>
+<button class="w-full h-14 bg-primary text-on-primary rounded-xl font-button-text text-button-text" onclick="location.reload()">
+                Ku noqo Hoyga
+            </button>
+</div>
+</div>
+<script>
+        const submitBtn = document.getElementById('submit-btn');
+        const overlay = document.getElementById('success-overlay');
+        const content = document.getElementById('success-content');
+
+        submitBtn.addEventListener('click', () => {
+            // Visual feedback loop
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span>';
+            
+            setTimeout(() => {
+                overlay.classList.remove('opacity-0', 'pointer-events-none');
+                content.classList.remove('scale-90');
+                content.classList.add('scale-100');
+            }, 1200);
+        });
+    </script>
+</body></html>

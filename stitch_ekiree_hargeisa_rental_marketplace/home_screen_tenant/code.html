@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree - Hoyga Kirada Hargeisa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-card {
+            background: rgba(30, 30, 30, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .premium-shadow {
+            box-shadow: 0 10px 30px -10px rgba(210, 105, 30, 0.1);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#002d45",
+                      "on-secondary-fixed-variant": "#5c4300",
+                      "secondary-fixed-dim": "#fbbc00",
+                      "tertiary": "#8dcdff",
+                      "surface-bright": "#393939",
+                      "inverse-primary": "#9a4600",
+                      "surface-variant": "#353534",
+                      "error-container": "#93000a",
+                      "surface-container-low": "#1c1b1b",
+                      "surface-container-lowest": "#0e0e0e",
+                      "primary-container": "#df7328",
+                      "on-secondary-container": "#6d5000",
+                      "on-tertiary": "#00344f",
+                      "surface": "#131313",
+                      "outline-variant": "#564338",
+                      "surface-container-high": "#2a2a2a",
+                      "inverse-on-surface": "#313030",
+                      "error": "#ffb4ab",
+                      "primary": "#ffb68d",
+                      "on-primary-container": "#481d00",
+                      "tertiary-container": "#2299da",
+                      "surface-tint": "#ffb68d",
+                      "on-secondary": "#402d00",
+                      "primary-fixed-dim": "#ffb68d",
+                      "secondary": "#ffe2ab",
+                      "on-surface-variant": "#ddc1b3",
+                      "secondary-fixed": "#ffdfa0",
+                      "outline": "#a58c7f",
+                      "on-surface": "#e5e2e1",
+                      "background": "#131313",
+                      "surface-container-highest": "#353534",
+                      "primary-fixed": "#ffdbc9",
+                      "on-secondary-fixed": "#261a00",
+                      "on-tertiary-fixed": "#001e30",
+                      "tertiary-fixed-dim": "#8dcdff",
+                      "on-error": "#690005",
+                      "on-tertiary-fixed-variant": "#004b70",
+                      "secondary-container": "#ffbf00",
+                      "on-primary-fixed-variant": "#763400",
+                      "inverse-surface": "#e5e2e1",
+                      "surface-dim": "#131313",
+                      "surface-container": "#201f1f",
+                      "on-primary": "#532200",
+                      "on-primary-fixed": "#321200",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed": "#cae6ff",
+                      "on-background": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-sm": "12px",
+                      "gutter": "16px",
+                      "container-margin": "20px",
+                      "stack-lg": "48px",
+                      "stack-md": "24px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "button-text": ["Plus Jakarta Sans"],
+                      "body-md": ["\"Source Serif 4\""],
+                      "label-caps": ["Plus Jakarta Sans"],
+                      "display-lg-mobile": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "body-lg": ["\"Source Serif 4\""]
+              },
+              "fontSize": {
+                      "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24 selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar (JSON Component Map) -->
+<header class="sticky top-0 w-full z-50 bg-background flex justify-between items-center px-container-margin py-base w-full">
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary font-bold">eKiree</h1>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface hover:opacity-80 p-2 transition-all">search</button>
+<div class="w-10 h-10 rounded-full border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up professional portrait of a Somali man in business casual attire, set against a blurred Hargeisa city skyline during the golden hour. The lighting is warm and directional, emphasizing stability and professionalism. The background is a sophisticated mix of deep shadows and terracotta-toned architectural highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxH6Re0WlYSoBdVoPsX_m2nKAFwoV8NNvWP4v9GRAfGob9H4rmCm0eaoALwX9efwVL6r8fOizpBT81fAeFc8TnVpXAdFtG_GsT2EKkU3y0PMlV0wu_oVfSuz7Ob8Xy7F0LfRAm9_5T2p9G4Ej8A2uNmw6W2_0mkJi6qclS8bAsoZ6W6rW9xMcVD0MBokB5lmA9ljeol0C1EGu5T-BBlNNHVOmlTKSwWi7AKk1Rf6UCACygRssM9MhWlm2Vb1UiPdP_dprOyPDDy38"/>
+</div>
+</div>
+</header>
+<main class="flex flex-col gap-stack-md">
+<!-- Search & Filters -->
+<section class="px-container-margin">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined">map</span>
+</div>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-4 pl-12 pr-4 text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent transition-all font-body-md text-body-md outline-none" placeholder="Raadi xaafad ama degmo..." type="text"/>
+</div>
+<div class="flex gap-3 mt-4 overflow-x-auto hide-scrollbar py-2">
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-primary text-on-primary font-label-caps text-label-caps uppercase transition-transform active:scale-95">Dhammaan</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps uppercase hover:bg-surface-container-highest transition-transform active:scale-95">Ibrahim Koodbuur</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps uppercase hover:bg-surface-container-highest transition-transform active:scale-95">Jigjiga Yar</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps uppercase hover:bg-surface-container-highest transition-transform active:scale-95">Maxamuud Haybe</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps uppercase hover:bg-surface-container-highest transition-transform active:scale-95">Axmed Dhagax</button>
+</div>
+</section>
+<!-- Recently Viewed (Kuwa dhowaan la eegay) -->
+<section class="flex flex-col gap-stack-sm">
+<div class="flex justify-between items-center px-container-margin">
+<h2 class="font-headline-md text-headline-md text-on-surface">Kuwa dhowaan la eegay</h2>
+<button class="text-primary font-label-caps text-label-caps">ARAG DHAMMAAN</button>
+</div>
+<div class="flex gap-gutter overflow-x-auto hide-scrollbar px-container-margin">
+<!-- Recent Item 1 -->
+<div class="min-w-[160px] flex flex-col gap-2 group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden relative border border-outline-variant">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An architectural photograph of a modern residential villa in Hargeisa, featuring clean lines, large glass windows, and traditional stone accents. The lighting is soft morning light, highlighting the tactile texture of the masonry. Deep shadows provide a sense of stability and physical depth in a modern minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR35z7_-qJBTCHQPldso3cYSHrb5VBso_im4AS6Fk7ZdL3d8LNc1zW6ETQu2P1U7lLvcyJI4I2q_9iPUKXxW3m4lnOP-e3ZWDUjBoXMC9KsZUsGmKE5HcAnoG4XLYJmbZ9k4g7YMv_f67cMm_OOrkWO1cH9uqnoGgU6lYTDpUP0nAyKopS5w_ktzlMBw1uTrHEp-hb8p8s8X3WLQCHPmBOKVUDH_XsgMby-QIg9HW5HaaNBVL65AIsu2p54JgnqjL3Uh-q9kuT-cE"/>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant line-clamp-1">Degmada Jigjiga Yar</p>
+</div>
+<!-- Recent Item 2 -->
+<div class="min-w-[160px] flex flex-col gap-2 group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden relative border border-outline-variant">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Inside a luxury apartment in Somaliland, showcasing a spacious living area with terracotta-colored plush seating and high ceilings. The room is bathed in natural sunlight filtering through ornate shutters, creating a sophisticated architectural mood. The design is a hybrid of Somali cultural aesthetics and modern minimalist interior design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC93eArKbe6laiimjhxg15Wahmem_SyU9tFXce-jK8I8Dcmq1cZjxgFWF-dPhr61Ddtij3zWCWJzf-BJgozGmjCHu8C-aBVD443Be636n_smErfCuHppsiPwOKL-gCFakWrvduidElZkSAqU4C-l_rX9CJEEC8aN113As8eDV2UWqiHxydNLUsoGZuLBqFpgACO29m_xoifdJeeGOk_8X2sXb-oHeCCiT0K8nCzQyDfvCb_SF6zWSspn8Wi2_F-K1k7i4BKZcaJ4js"/>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant line-clamp-1">Degmada Ibrahim Koodbuur</p>
+</div>
+<!-- Recent Item 3 -->
+<div class="min-w-[160px] flex flex-col gap-2 group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden relative border border-outline-variant">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A twilight view of a contemporary townhouse in Hargeisa with warm interior lights glowing against the dark blue sky. The building features bold structural lines and a premium terracotta finish. Soft ambient shadows from nearby palm trees dance on the facade, evoking a feeling of calm and high-end living." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5UutQbRDO-RdcbFQYjVwquFwEQwXHYd2nsuv60ek6FI-NHVb7JN7meuXj5PjvmlmJ28SkNZWADAvgHM1r0dnIgEJtTcRJAvnt17-aCcj6fHZyNqmDqd9qEXEJp9Z2djEKsu4uIxwUw5gZNGDyGzurNIVyjE-gMXSXhsJTv81k8_oXpZFzAnCR4rS2MMnWtO5RmPKWZ02fWz39bQtzU-hxapyp1fZJD_CM8aBcnhGCr7Utvi0SBWLJC_v9nQf4dZ3guptFhkI7YEg"/>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant line-clamp-1">Degmada 26 June</p>
+</div>
+</div>
+</section>
+<!-- Main Feed -->
+<section class="px-container-margin flex flex-col gap-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Guryaha Cusub</h2>
+<!-- Property Card 1 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container premium-shadow border border-outline-variant group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A wide-angle landscape shot of a premium Hargeisa estate featuring a lush garden and a multi-story white villa with terracotta roof tiles. The sun is at a high angle, casting sharp, high-contrast shadows that emphasize the architectural geometry. The scene feels physically substantial and exclusive, set against a clear blue sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1D0rPR934qCOpewdEWV9bS2aI5A6tZD9TWQ5IJRrHzMsBN94EA1TYYGqWBKolGhJw7HJD238P68982kCGRiwj65T7ZmwCgkVjmwN--t-XM4l8Lfv7U8u3-gJzA_PQyeNguDOo-Lo5lJPTxxBIZmbuuYMz1lbeNCcIZFrNIuJdDw7Z8VnV-se2-g_VVyMW3GWu-y_YYHxMSX-SWWGm3c3QGl21y13JJuLdg_x5RFGIArt9M9nyHqhZveZyMoX8BIlYG9qugjLW250"/>
+<div class="absolute top-4 left-4 bg-surface/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1 border border-outline-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-[10px] text-on-surface tracking-wider">LA XAQIIJIYEY</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-background/90 backdrop-blur-sm px-4 py-2 rounded-lg border border-primary/20">
+<p class="font-headline-md text-headline-md text-primary">$450<span class="text-on-surface-variant font-body-md text-sm">/bishii</span></p>
+</div>
+</div>
+<div class="p-stack-sm flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Villa Qurux Badan</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Degmada Ibrahim Koodbuur</p>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors">favorite</button>
+</div>
+<div class="flex gap-4 mt-2">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">bed</span>
+<span class="font-body-md text-sm">4 Qol</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">shower</span>
+<span class="font-body-md text-sm">3 Musqul</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container premium-shadow border border-outline-variant group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Interior architectural photography of a luxury kitchen and dining area in a Hargeisa property. Dark granite countertops contrast with warm wood cabinetry. High-end pendant lighting creates a sophisticated atmosphere. The image is crisp, with a focus on tactile materials and a modern minimalist layout that feels premium and reliable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8ZjgrkMCMbxyBby_yBj_5XHq3apgGt1dgRS5-EcjnH-5BBt8u6U_PwrW12W-1k7uV5UvntjkW-WzBSvEoveYYw1xz4vTOccNZeSd9OKWGw7f2iFwdkKg0DDB8oQLP5854O-L9Dr2KkeCHcKHlFUSrq6NaxTiMhkdt7TF2o1-QJ7Vysj9ZId2RssyFAORfxRRAkq2G7u1H0M4PnAIshCMg_txAbBuGJq3yMC46tjg4YngNmieviZPneNz-3MnillMXtmnvrSHK0Aw"/>
+<div class="absolute top-4 left-4 bg-surface/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1 border border-outline-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-[10px] text-on-surface tracking-wider">LA XAQIIJIYEY</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-background/90 backdrop-blur-sm px-4 py-2 rounded-lg border border-primary/20">
+<p class="font-headline-md text-headline-md text-primary">$320<span class="text-on-surface-variant font-body-md text-sm">/bishii</span></p>
+</div>
+</div>
+<div class="p-stack-sm flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Guri Casri ah (Apartment)</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Degmada Jigjiga Yar</p>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors">favorite</button>
+</div>
+<div class="flex gap-4 mt-2">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">bed</span>
+<span class="font-body-md text-sm">2 Qol</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">shower</span>
+<span class="font-body-md text-sm">2 Musqul</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container premium-shadow border border-outline-variant group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An exterior view of a stylish three-story apartment block in Hargeisa during the blue hour. The building uses a sophisticated palette of greys and terracotta, with glowing warm yellow lights in the stairwells. The composition is balanced and architectural, emphasizing the stability and high quality of the construction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMpwkTCKTCpp5xYhwGjp6dJddTT6nUzN_GJgG_glY5U6M5PXOoXYnHCDV0vXJBYjtj8vmG7fuRdOGEnFPWM8QiolXEfzUEA6H3veTrXk5o_7K2Vexp_aotOw3QlQJHwKE9YY4Wm9ysqH9MQeCwyTNWYZc-FsJ3-Rm6_Ap_iZVAKT7IlyQmHA_Z7DcZ8lblGZBUYBToQsubm7l6qLOVSDtS8w2uwgqzT2lehT9cUJwTsR2a8oodVu6Qarr8V33MqsSXbrh28ui4Yy4"/>
+<div class="absolute top-4 left-4 bg-surface/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1 border border-outline-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-[10px] text-on-surface tracking-wider">LA XAQIIJIYEY</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-background/90 backdrop-blur-sm px-4 py-2 rounded-lg border border-primary/20">
+<p class="font-headline-md text-headline-md text-primary">$280<span class="text-on-surface-variant font-body-md text-sm">/bishii</span></p>
+</div>
+</div>
+<div class="p-stack-sm flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Guri weyn oo qoyska ah</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Degmada Axmed Dhagax</p>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors">favorite</button>
+</div>
+<div class="flex gap-4 mt-2">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">bed</span>
+<span class="font-body-md text-sm">5 Qol</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">shower</span>
+<span class="font-body-md text-sm">4 Musqul</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (JSON Component Map) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface-container border-t border-outline-variant shadow-lg flex justify-around items-center px-4 py-3 w-full">
+<!-- Hoy - Active -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 Active: scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-[10px] mt-1">Hoy</span>
+</a>
+<!-- Kaydsan -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest transition-transform" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-caps text-[10px] mt-1">Kaydsan</span>
+</a>
+<!-- Farriimaha -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest transition-transform relative" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-caps text-[10px] mt-1">Farriimaha</span>
+<div class="absolute top-0 right-1 w-2 h-2 bg-primary rounded-full"></div>
+</a>
+<!-- Xisaabta -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-[10px] mt-1">Xisaabta</span>
+</a>
+</nav>
+<!-- Micro-interactions Script -->
+<script>
+        document.querySelectorAll('button, a').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.classList.add('scale-95');
+                setTimeout(() => el.classList.remove('scale-95'), 150);
+            });
+        });
+
+        // Simple horizontal scroll wheel support for filter chips
+        const filterContainer = document.querySelector('.hide-scrollbar');
+        if (filterContainer) {
+            filterContainer.addEventListener('wheel', (evt) => {
+                evt.preventDefault();
+                filterContainer.scrollLeft += evt.deltaY;
+            });
+        }
+    </script>
+</body></html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ballanso Booqasho - eKiree</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:opsz,wght@8-60,400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .time-slot-input:checked + label {
+            background-color: #df7328;
+            color: #481d00;
+            border-color: #df7328;
+            font-weight: 700;
+        }
+        .date-tile-input:checked + label {
+            background-color: #df7328;
+            border-color: #df7328;
+        }
+        .date-tile-input:checked + label span {
+            color: #481d00;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353534;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#564338",
+                        "surface-container-high": "#2a2a2a",
+                        "error-container": "#93000a",
+                        "primary-fixed": "#ffdbc9",
+                        "primary-fixed-dim": "#ffb68d",
+                        "surface": "#131313",
+                        "on-primary": "#532200",
+                        "on-surface-variant": "#ddc1b3",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-fixed-dim": "#8dcdff",
+                        "background": "#131313",
+                        "tertiary-container": "#2299da",
+                        "secondary-container": "#ffbf00",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdfa0",
+                        "primary-container": "#df7328",
+                        "tertiary-fixed": "#cae6ff",
+                        "on-tertiary": "#00344f",
+                        "tertiary": "#8dcdff",
+                        "surface-container-highest": "#353534",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary-fixed": "#261a00",
+                        "secondary-fixed-dim": "#fbbc00",
+                        "on-primary-fixed": "#321200",
+                        "on-tertiary-fixed-variant": "#004b70",
+                        "surface-container": "#201f1f",
+                        "on-tertiary-fixed": "#001e30",
+                        "surface-dim": "#131313",
+                        "on-secondary": "#402d00",
+                        "secondary": "#ffe2ab",
+                        "surface-tint": "#ffb68d",
+                        "on-error": "#690005",
+                        "on-tertiary-container": "#002d45",
+                        "on-primary-container": "#481d00",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "surface-bright": "#393939",
+                        "inverse-surface": "#e5e2e1",
+                        "on-primary-fixed-variant": "#763400",
+                        "primary": "#ffb68d",
+                        "on-background": "#e5e2e1",
+                        "surface-variant": "#353534",
+                        "outline": "#a58c7f",
+                        "inverse-primary": "#9a4600",
+                        "on-surface": "#e5e2e1",
+                        "on-secondary-container": "#6d5000",
+                        "surface-container-lowest": "#0e0e0e",
+                        "error": "#ffb4ab"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-margin": "20px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "gutter": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["\"Source Serif 4\""],
+                        "body-lg": ["\"Source Serif 4\""],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "button-text": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 shadow-sm border-b border-surface-variant bg-background flex justify-between items-center px-container-margin h-16">
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">eKiree</h1>
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="pt-24 px-container-margin max-w-2xl mx-auto">
+<!-- Back Button -->
+<div class="mb-stack-md">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+<span class="font-label-caps text-label-caps">Dib u laabo</span>
+</button>
+</div>
+<!-- Header Section -->
+<section class="mb-stack-lg">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-2">Ballanso Booqasho</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Dooro taariikhda iyo wakhtiga kuu habboon si aad u soo eegto guriga.</p>
+</section>
+<!-- Property Preview Card (Mini) -->
+<div class="bg-surface-container rounded-xl overflow-hidden mb-stack-lg border border-outline-variant/30 flex items-center p-4 gap-4">
+<div class="w-20 h-20 rounded-lg bg-cover bg-center flex-shrink-0" data-alt="A luxurious modern villa in Hargeisa featuring clean architectural lines, large glass windows reflecting the golden sunset light, and high-quality construction materials. The house is surrounded by a minimalist landscaped garden under a warm, clear Somaliland sky. Professional architectural photography style, high contrast, with deep terracotta accents reflecting the eKiree brand identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuADzTjTsTSNBQRsFeIoU4HSHf2MT610GJho2F3eVAGs4OXwl1coN0dzb_HCB4n34rkdVMBeR-WyDb-4uhoyiIlXJJlPZEQOdzsJRDV9OifCAyMR62Q4Qxr_aD6VGCOh8nrldNTZPU8feMxotwEjqLFHnBE5Zz8GwECJNVrPpLQCC-BSMpm6F67U7pJihfFFqrst-LYd8qA1_pdOSI9A7U8qo4kChr6kj9PVRMlvreilzOYR586tDMRehUVxSg6w2r8tvwJ7iDo0hrM')">
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-primary">DEGMADA IBRAAHIM KOODBUUR</span>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">Guri Casri ah - 4 Qol</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">$450 / bishii</p>
+</div>
+</div>
+<!-- Date Selection -->
+<section class="mb-stack-lg">
+<div class="flex items-center justify-between mb-stack-sm">
+<h4 class="font-headline-md text-headline-md text-lg">Taariikhda</h4>
+<div class="flex gap-2">
+<button class="p-2 rounded-full border border-outline-variant hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">chevron_left</span></button>
+<button class="p-2 rounded-full border border-outline-variant hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined text-sm">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-4 sm:grid-cols-7 gap-3">
+<!-- Today -->
+<div class="relative">
+<input checked="" class="hidden date-tile-input" id="date_today" name="visit_date" type="radio"/>
+<label class="flex flex-col items-center justify-center p-4 rounded-xl border border-outline-variant bg-surface-container cursor-pointer hover:border-primary transition-all" for="date_today">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Sab</span>
+<span class="font-headline-md text-headline-md text-on-surface">18</span>
+</label>
+</div>
+<!-- Sunday -->
+<div class="relative">
+<input class="hidden date-tile-input" id="date_19" name="visit_date" type="radio"/>
+<label class="flex flex-col items-center justify-center p-4 rounded-xl border border-outline-variant bg-surface-container cursor-pointer hover:border-primary transition-all" for="date_19">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Axa</span>
+<span class="font-headline-md text-headline-md text-on-surface">19</span>
+</label>
+</div>
+<!-- Monday -->
+<div class="relative">
+<input class="hidden date-tile-input" id="date_20" name="visit_date" type="radio"/>
+<label class="flex flex-col items-center justify-center p-4 rounded-xl border border-outline-variant bg-surface-container cursor-pointer hover:border-primary transition-all" for="date_20">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Isn</span>
+<span class="font-headline-md text-headline-md text-on-surface">20</span>
+</label>
+</div>
+<!-- Tuesday -->
+<div class="relative">
+<input class="hidden date-tile-input" id="date_21" name="visit_date" type="radio"/>
+<label class="flex flex-col items-center justify-center p-4 rounded-xl border border-outline-variant bg-surface-container cursor-pointer hover:border-primary transition-all" for="date_21">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Tal</span>
+<span class="font-headline-md text-headline-md text-on-surface">21</span>
+</label>
+</div>
+<!-- Extra dates for desktop flow -->
+<div class="hidden sm:block relative">
+<input class="hidden date-tile-input" id="date_22" name="visit_date" type="radio"/>
+<label class="flex flex-col items-center justify-center p-4 rounded-xl border border-outline-variant bg-surface-container cursor-pointer hover:border-primary transition-all" for="date_22">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Arb</span>
+<span class="font-headline-md text-headline-md text-on-surface">22</span>
+</label>
+</div>
+<div class="hidden sm:block relative">
+<input class="hidden date-tile-input" id="date_23" name="visit_date" type="radio"/>
+<label class="flex flex-col items-center justify-center p-4 rounded-xl border border-outline-variant bg-surface-container cursor-pointer hover:border-primary transition-all" for="date_23">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Kha</span>
+<span class="font-headline-md text-headline-md text-on-surface">23</span>
+</label>
+</div>
+<div class="hidden sm:block relative">
+<input class="hidden date-tile-input" id="date_24" name="visit_date" type="radio"/>
+<label class="flex flex-col items-center justify-center p-4 rounded-xl border border-outline-variant bg-surface-container cursor-pointer hover:border-primary transition-all" for="date_24">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Jim</span>
+<span class="font-headline-md text-headline-md text-on-surface">24</span>
+</label>
+</div>
+</div>
+</section>
+<!-- Time Slot Selection -->
+<section class="mb-stack-lg">
+<h4 class="font-headline-md text-headline-md text-lg mb-stack-sm">Wakhtiga</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<div>
+<input class="hidden time-slot-input" id="time_9" name="visit_time" type="radio"/>
+<label class="flex items-center justify-center h-14 rounded-xl border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-all text-on-surface font-button-text" for="time_9">
+                        9:00 AM
+                    </label>
+</div>
+<div>
+<input checked="" class="hidden time-slot-input" id="time_11" name="visit_time" type="radio"/>
+<label class="flex items-center justify-center h-14 rounded-xl border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-all text-on-surface font-button-text" for="time_11">
+                        11:00 AM
+                    </label>
+</div>
+<div>
+<input class="hidden time-slot-input" id="time_14" name="visit_time" type="radio"/>
+<label class="flex items-center justify-center h-14 rounded-xl border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-all text-on-surface font-button-text" for="time_14">
+                        2:00 PM
+                    </label>
+</div>
+<div>
+<input class="hidden time-slot-input" id="time_16" name="visit_time" type="radio"/>
+<label class="flex items-center justify-center h-14 rounded-xl border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-all text-on-surface font-button-text" for="time_16">
+                        4:00 PM
+                    </label>
+</div>
+<div>
+<input class="hidden time-slot-input" id="time_17" name="visit_time" type="radio"/>
+<label class="flex items-center justify-center h-14 rounded-xl border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-all text-on-surface font-button-text" for="time_17">
+                        5:30 PM
+                    </label>
+</div>
+</div>
+</section>
+<!-- Message/Notes (Optional) -->
+<section class="mb-stack-lg">
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="notes">Fariin Dheeraad ah (Ikhtiyaari)</label>
+<textarea class="w-full bg-surface-container border border-outline-variant rounded-xl p-4 text-on-surface focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-surface-variant" id="notes" placeholder="Ma qabtaa wax su'aalo ah oo dheeraad ah?" rows="3"></textarea>
+</section>
+</main>
+<!-- Floating Action Area -->
+<div class="fixed bottom-0 left-0 w-full p-container-margin bg-background/80 backdrop-blur-md z-40 border-t border-outline-variant/10">
+<div class="max-w-2xl mx-auto flex flex-col gap-4">
+<button class="w-full h-14 bg-primary-container text-on-primary-container font-button-text text-button-text rounded-xl shadow-lg hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">event_available</span>
+                Xaqiiji Ballanta
+            </button>
+<p class="text-center font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">
+                Adigoo gujinaya badhanka, waxaad aqbashay shuruudaha eKiree
+            </p>
+</div>
+</div>
+<!-- Bottom Navigation (Shared Component) - Hidden on this task-focused screen as per mandate -->
+<!-- But we'll add a simple interaction script for better feeling -->
+<script>
+        // Micro-interactions for button press
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('mousedown', () => {
+                btn.style.boxShadow = 'inset 0 2px 4px rgba(0,0,0,0.3)';
+            });
+            btn.addEventListener('mouseup', () => {
+                btn.style.boxShadow = '';
+            });
+        });
+
+        // Toggle logic for selection
+        document.querySelectorAll('.date-tile-input, .time-slot-input').forEach(input => {
+            input.addEventListener('change', (e) => {
+                // Visual feedback sound or haptic simulation could go here
+                console.log('Selection updated:', e.target.id);
+            });
+        });
+    </script>
+</body></html>

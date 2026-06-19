@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="so"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>eKiree Onboarding - Verified Listings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #131313; /* background from config */
+            color: #e5e2e1; /* on-background from config */
+            font-family: "Source Serif 4", serif;
+            overflow: hidden;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .perspective-card {
+            perspective: 1000px;
+        }
+
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .glass-panel {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Tactical Button Interaction */
+        .btn-press:active {
+            transform: scale(0.96);
+            box-shadow: inset 0 4px 6px rgba(0,0,0,0.4);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#ddc1b3",
+                      "on-surface": "#e5e2e1",
+                      "primary-fixed-dim": "#ffb68d",
+                      "secondary-fixed-dim": "#fbbc00",
+                      "outline-variant": "#564338",
+                      "on-primary": "#532200",
+                      "background": "#131313",
+                      "on-tertiary": "#00344f",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#5c4300",
+                      "on-secondary-fixed": "#261a00",
+                      "on-tertiary-fixed": "#001e30",
+                      "tertiary-container": "#2299da",
+                      "surface-container-high": "#2a2a2a",
+                      "inverse-primary": "#9a4600",
+                      "surface-container-highest": "#353534",
+                      "surface-container": "#201f1f",
+                      "surface-bright": "#393939",
+                      "surface-container-low": "#1c1b1b",
+                      "on-primary-container": "#481d00",
+                      "on-background": "#e5e2e1",
+                      "on-primary-fixed-variant": "#763400",
+                      "on-tertiary-container": "#002d45",
+                      "error": "#ffb4ab",
+                      "surface-dim": "#131313",
+                      "surface": "#131313",
+                      "error-container": "#93000a",
+                      "outline": "#a58c7f",
+                      "tertiary-fixed-dim": "#8dcdff",
+                      "tertiary": "#8dcdff",
+                      "on-secondary": "#402d00",
+                      "inverse-on-surface": "#313030",
+                      "primary-container": "#df7328",
+                      "surface-variant": "#353534",
+                      "primary": "#ffb68d",
+                      "primary-fixed": "#ffdbc9",
+                      "secondary": "#ffe2ab",
+                      "surface-tint": "#ffb68d",
+                      "secondary-fixed": "#ffdfa0",
+                      "on-secondary-container": "#6d5000",
+                      "tertiary-fixed": "#cae6ff",
+                      "on-tertiary-fixed-variant": "#004b70",
+                      "secondary-container": "#ffbf00",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-error": "#690005",
+                      "on-primary-fixed": "#321200",
+                      "inverse-surface": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "24px",
+                      "gutter": "16px",
+                      "base": "8px",
+                      "stack-sm": "12px",
+                      "container-margin": "20px",
+                      "stack-lg": "48px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "label-caps": ["Plus Jakarta Sans"],
+                      "button-text": ["Plus Jakarta Sans"],
+                      "display-lg-mobile": ["Plus Jakarta Sans"],
+                      "body-md": ["\"Source Serif 4\""],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["\"Source Serif 4\""]
+              },
+              "fontSize": {
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen">
+<!-- Hero Content Canvas -->
+<main class="flex-1 flex flex-col justify-center items-center px-container-margin relative">
+<!-- Background Ambient Glow -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden">
+<div class="absolute -top-[10%] -left-[10%] w-[60%] h-[60%] bg-primary-container opacity-10 blur-[120px] rounded-full"></div>
+<div class="absolute -bottom-[10%] -right-[10%] w-[50%] h-[50%] bg-secondary-container opacity-5 blur-[100px] rounded-full"></div>
+</div>
+<!-- Illustration Section (Bento Inspired Center) -->
+<div class="w-full max-w-md flex flex-col items-center gap-stack-lg z-10">
+<div class="relative w-full aspect-square max-w-[280px] float-animation">
+<!-- House Illustration Card -->
+<div class="absolute inset-0 rounded-xl overflow-hidden shadow-2xl shadow-black/50 ring-1 ring-outline-variant bg-surface-container-low glass-panel">
+<img class="w-full h-full object-cover opacity-80 mix-blend-luminosity" data-alt="A cinematic, high-end architectural photography of a modern minimalist villa in Hargeisa at twilight. The house features clean structural lines, warm terracotta-tinted stone walls, and large floor-to-ceiling glass windows that glow with soft internal lighting. The setting is serene and stable, evoking premium Somali real estate. The visual style is deep and moody with high contrast dark mode tones, accented by vibrant terracotta highlights to match the brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWMQTY3FTQCRSW7J4zGPnMwjs5SH5daXy4KeNwgZsuR6COn8_2RPILBG7Fi59H-DDD67qTS6vSrNlPgiQ491mfatXB4RXFNZR3_J-0ukbgZOR4qW0TFi9Wd7Y2XarZEjQRbgwuo8OY6R4zVTkQ5O6AFQerWqHgd689xaiQAzLzAz5gQcjOp0IQMX3LxjQjU7zkuEpKlKyRIA_11xhoBEmLJoQ5pbh4_VAnaqQgeiFbrDBZfhfLV7WHedwXvPM5sSmuCVhMkNdQFc4"/>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+<!-- Verified Badge Floating -->
+<div class="absolute top-4 right-4 bg-primary text-on-primary p-3 rounded-full shadow-lg flex items-center justify-center scale-110">
+<span class="material-symbols-outlined !text-[28px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<!-- Decorative Structural Lines (Architectural Feel) -->
+<div class="absolute -bottom-4 -left-4 w-24 h-24 border-b-2 border-l-2 border-primary-container rounded-bl-xl opacity-40"></div>
+<div class="absolute -top-4 -right-4 w-24 h-24 border-t-2 border-r-2 border-primary rounded-tr-xl opacity-20"></div>
+</div>
+<!-- Copy Content -->
+<div class="text-center space-y-stack-sm mt-stack-md">
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-background tracking-tight">
+                    Guryo la hubiyay
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[300px] mx-auto leading-relaxed">
+                    Dhammaan guryaha ku jira eKiree waa kuwo la xaqiijiyay si aad u dareento kalsooni.
+                </p>
+</div>
+</div>
+</main>
+<!-- Navigation & Footer Controls -->
+<footer class="w-full px-container-margin pb-stack-lg flex flex-col items-center gap-stack-md z-20">
+<!-- Progress Dots (3 dots) -->
+<div class="flex items-center gap-2 mb-stack-sm">
+<div class="h-1.5 w-8 rounded-full bg-primary transition-all duration-300"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-surface-container-highest transition-all duration-300"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-surface-container-highest transition-all duration-300"></div>
+</div>
+<!-- Primary Call to Action -->
+<button class="w-full max-w-sm py-4 bg-primary-container text-on-primary-container font-button-text text-button-text rounded-xl shadow-lg shadow-primary-container/20 btn-press flex items-center justify-center gap-2 group">
+<span>Xiga</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+<!-- Secondary skip option -->
+<button class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest hover:text-primary transition-colors py-2">
+            Ka gudub
+        </button>
+</footer>
+<!-- Interactive Layer: Hover/Interaction Particles Script -->
+<script>
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            // Subtle parallax effect for the house card
+            const card = document.querySelector('.float-animation');
+            if(card) {
+                const moveX = (x - 0.5) * 15;
+                const moveY = (y - 0.5) * 15;
+                card.style.transform = `translate(${moveX}px, ${moveY}px)`;
+            }
+        });
+
+        // Haptic feedback simulation for the button
+        const mainBtn = document.querySelector('.btn-press');
+        mainBtn.addEventListener('click', () => {
+            if (window.navigator.vibrate) {
+                window.navigator.vibrate(10);
+            }
+            // Transition logic would go here
+        });
+    </script>
+</body></html>
